@@ -175,7 +175,7 @@ def serialize_game_state(
     if g == "zha_jin_hua":
         return _ser_zha_jin_hua(env, reveal_all)
     if g == "liars_dice":
-        return _ser_liars_dice(env, reveal_all)
+        return _ser_liars_dice(env, reveal_all, mode)
     raise KeyError(g)
 
 
@@ -193,7 +193,11 @@ def _ser_blackjack(env: Any, reveal_all: bool, last_snapshot: Optional[Dict[str,
         dealer_total = last_snapshot["dealer_total"]
         player_hands = last_snapshot["player_hands"]
         active_idx = -1
-        phase_banner = f"上一手已结算 ({last_snapshot['outcome_zh']}) · 请为第 {env.hands_played + 1} 手选择下注档位"
+        phase_banner = (
+            f"上一手已结算 ({last_snapshot['outcome_zh']}) · 本靴牌局已结束"
+            if env.done
+            else f"上一手已结算 ({last_snapshot['outcome_zh']}) · 请为第 {env.hands_played + 1} 手选择下注档位"
+        )
     else:
         d_cards_raw = list(env.dealer_cards)
         d_show_hole = env.dealer_hole_revealed or reveal_all
@@ -255,8 +259,11 @@ def _ser_in_between(env: Any, last_snapshot: Optional[Dict[str, Any]]) -> Tuple[
     probs = env.exact_probabilities()
     r_lo, r_hi = env.posts
     is_pair = (r_lo == r_hi)
-    # Locate the two actual 52-card objects dealt as current posts (last 2 cards drawn)
-    if env.deck_pos >= 2:
+    # Locate the two actual 52-card objects dealt as current posts (last 2 cards drawn).
+    # When done, no new posts were dealt after the final shot, so reuse last_snapshot's posts.
+    if env.done and last_snapshot is not None and last_snapshot.get("posts_cards"):
+        post_cards = last_snapshot["posts_cards"]
+    elif env.deck_pos >= 2:
         c_a = int(env.deck[env.deck_pos - 2])
         c_b = int(env.deck[env.deck_pos - 1])
         ra = 1 if (c_a >> 2) == 12 else (c_a >> 2) + 2
@@ -282,7 +289,7 @@ def _ser_in_between(env: Any, last_snapshot: Optional[Dict[str, Any]]) -> Tuple[
 
     table = {
         "kind": "in_between",
-        "round_idx": int(env.round_idx) + 1,
+        "round_idx": max(1, int(env.round_idx)) if env.done else int(env.round_idx) + 1,
         "cards_remaining": int(52 - env.deck_pos),
         "pot": round(float(env.pot), 2),
         "cash": [round(float(env.cash[0]), 2), round(float(env.cash[1]), 2)],
@@ -340,7 +347,7 @@ def _ser_banker_niuniu(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List
         {"label": "当前阶段", "value": stage_names.get(env.stage, "已结算"), "tone": "neutral"},
         {"label": "当前行动方4张预期倍率", "value": f"E[M_牌型] = {exp_m:.2f}x", "tone": "good" if exp_m >= 1.55 else ("bad" if exp_m <= 1.20 else "neutral")},
         {"label": "凑成牛七及以上概率", "value": f"{p_niu7p*100:.1f}% (牛牛/五花 {p_niuniu*100:.1f}%)", "tone": "good" if p_niu7p >= 0.4 else "neutral"},
-        {"label": "定庄与总杠杆", "value": ("待定庄" if env.banker < 0 else f"P{env.banker} 坐庄 ({env.banker_mult}x) · 闲压 {env.player_mult}x"), "tone": "warn" if env.banker >= 0 else "neutral"},
+        {"label": "定庄与总杠杆", "value": ("待定庄" if env.banker < 0 else (f"P{env.banker} 坐庄 ({env.banker_mult}x) · 待闲家压注" if env.stage < 3 else f"P{env.banker} 坐庄 ({env.banker_mult}x) · 闲压 {env.player_mult}x")), "tone": "warn" if env.banker >= 0 else "neutral"},
     ]
     return table, telemetry
 
@@ -386,9 +393,9 @@ def _ser_hulhe(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List[Dict[st
     }
     telemetry = [
         {"label": "当前街与加注封顶", "value": f"{street_zh.split(' ')[0]} · 已加注 {env.raises_this_street}/4 次", "tone": "warn" if env.raises_this_street >= 3 else "neutral"},
-        {"label": "总底池 / 需跟注", "value": f"底池 {pot:.0f} · 需跟 {to_call:.0f}", "tone": "neutral"},
+        {"label": "总底池 / 需跟注", "value": f"底池 {pot:.0f} · 已结束" if env.done else f"底池 {pot:.0f} · 需跟 {to_call:.0f}", "tone": "neutral"},
         {"label": f"P{actor} 蒙特卡洛胜率 (MC Equity)", "value": f"{eq*100:.1f}%", "tone": "good" if eq >= 0.58 else ("bad" if eq <= 0.38 else "neutral")},
-        {"label": "当前底池赔率门槛", "value": f"{pot_odds*100:.1f}%" if to_call > 0 else "免费过牌 (0%)", "tone": "good" if eq > pot_odds else "bad"},
+        {"label": "当前底池赔率门槛", "value": "已结束" if env.done else (f"{pot_odds*100:.1f}%" if to_call > 0 else "免费过牌 (0%)"), "tone": "neutral" if env.done else ("good" if eq > pot_odds else "bad")},
     ]
     return table, telemetry
 
@@ -435,7 +442,7 @@ def _ser_show_hand(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List[Dic
         {"label": "明牌大先说话", "value": f"本轮 P{env.street_speaker} 明牌领先先行动", "tone": "neutral"},
         {"label": "底池 / 剩余有效筹码", "value": f"池 {pot:.0f} · P0余 {50-env.contrib[0]:.0f} / P1余 {50-env.contrib[1]:.0f}", "tone": "warn" if env.all_in_triggered else "neutral"},
         {"label": f"P{actor} 已知牌力估值", "value": f"{strength*100:.1f} / 100", "tone": "good" if strength >= 0.6 else ("bad" if strength <= 0.3 else "neutral")},
-        {"label": "梭哈状态", "value": "已触发 All-in 梭哈!" if env.all_in_triggered else ("本轮允许梭哈" if (env.street >= 3 or min(50-env.contrib[0], 50-env.contrib[1]) <= 20) else "常规加注轮"), "tone": "warn" if env.all_in_triggered else "neutral"},
+        {"label": "梭哈状态", "value": "已触发 All-in 梭哈!" if env.all_in_triggered else ("本轮允许梭哈" if (env.street >= 2 or min(50-env.contrib[0], 50-env.contrib[1]) <= 20) else "常规加注轮"), "tone": "warn" if env.all_in_triggered else "neutral"},
     ]
     return table, telemetry
 
@@ -463,7 +470,7 @@ def _ser_zha_jin_hua(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List[D
 
     table = {
         "kind": "zha_jin_hua",
-        "round_num": int(env.bet_turns) + 1,
+        "round_num": int(env.current_round),
         "max_rounds": int(env.max_rounds),
         "p0_cards": p0_cards,
         "p1_cards": p1_cards,
@@ -478,15 +485,15 @@ def _ser_zha_jin_hua(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List[D
         "payoffs": [round(float(env.cumulative_payoffs[0]), 2), round(float(env.cumulative_payoffs[1]), 2)],
     }
     telemetry = [
-        {"label": "当前轮次 / 封顶", "value": f"第 {min(env.bet_turns + 1, env.max_rounds)} / {env.max_rounds} 轮", "tone": "warn" if env.bet_turns >= 10 else "neutral"},
+        {"label": "当前轮次 / 封顶", "value": f"第 {min(int(env.current_round), int(env.max_rounds))} / {env.max_rounds} 轮", "tone": "warn" if env.current_round >= 10 else "neutral"},
         {"label": "闷/看状态", "value": f"P0 {'已看牌' if env.seen[0] else '闷牌'} · P1 {'已看牌' if env.seen[1] else '闷牌'}", "tone": "neutral"},
         {"label": "当前基础档 / 跟注 / 比牌成本", "value": f"基础 {stake_val:.0f} · 跟注 {call_cost:.0f} · 比牌 {compare_cost:.0f}", "tone": "neutral"},
-        {"label": "底池总额", "value": f"{pot:.0f} 筹码 (2-3-5管豹子开启)", "tone": "good" if pot >= 20 else "neutral"},
+        {"label": "底池总额", "value": f"{pot:.0f} 筹码 ({'2-3-5管豹子开启' if getattr(env, 'enable_235', True) else '2-3-5管豹子关闭'})", "tone": "good" if pot >= 20 else "neutral"},
     ]
     return table, telemetry
 
 
-def _ser_liars_dice(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List[Dict[str, Any]]]:
+def _ser_liars_dice(env: Any, reveal_all: bool, mode: str = "human_vs_ai") -> Tuple[Dict[str, Any], List[Dict[str, Any]]]:
     p0_dice = [int(x) for x in env.dice[0]]
     p1_dice = [int(x) for x in env.dice[1]]
     last_bid_obj = None
@@ -534,10 +541,11 @@ def _ser_liars_dice(env: Any, reveal_all: bool) -> Tuple[Dict[str, Any], List[Di
         "total_match": total_match,
         "payoffs": [round(float(env.cumulative_payoffs[0]), 2), round(float(env.cumulative_payoffs[1]), 2)],
     }
+    p0_ref = "我方" if mode == "human_vs_ai" else "P0 "
     telemetry = [
         {"label": "1 点赖子状态", "value": "已叫斋（1点不再百搭）" if (last_bid_obj and last_bid_obj["is_zhai"]) else "普通模式（1点万能百搭）", "tone": "warn" if (last_bid_obj and last_bid_obj["is_zhai"]) else "good"},
         {"label": "当前桌面最高叫点", "value": last_bid_obj["label"] if last_bid_obj else "尚未叫点（首家自由开叫）", "tone": "neutral"},
-        {"label": "我方手牌直接贡献", "value": f"含 {p0_match} 颗目标点 (共5颗)" if highlight_face > 0 else f"我方含 {p0_dice.count(1)} 颗万能 1 点", "tone": "good" if p0_match >= 3 else "neutral"},
+        {"label": f"{p0_ref}手牌直接贡献", "value": f"含 {p0_match} 颗目标点 (共5颗)" if highlight_face > 0 else f"{p0_ref}含 {p0_dice.count(1)} 颗万能 1 点", "tone": "good" if p0_match >= 3 else "neutral"},
         {"label": "开盅实点统计", "value": f"全场实际共 {total_match} 颗！" if total_match is not None else "开盅前对手骰盅保密", "tone": "good" if (total_match is not None and last_bid_obj and total_match >= last_bid_obj["quantity"]) else ("bad" if total_match is not None else "neutral")},
     ]
     return table, telemetry

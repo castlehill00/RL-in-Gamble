@@ -216,10 +216,11 @@ class ArenaManager:
                 hands_ser = []
                 for hi, h in enumerate(p_hands_now):
                     t, s = bj_hand_value(h)
+                    surr = bool(self.env.hand_surrendered[hi]) if hi < len(self.env.hand_surrendered) else False
                     hands_ser.append({
                         "index": hi,
                         "cards": [_bj_rg_card_obj(rg, hi * 7 + j + 2, hidden=False) for j, rg in enumerate(h)],
-                        "total_label": "爆牌" if t > 21 else ("21点!" if t == 21 else ("软" if s else "硬") + f" {t}点"),
+                        "total_label": "爆牌" if t > 21 else ("投降" if surr else ("21点!" if t == 21 else ("软" if s else "硬") + f" {t}点")),
                         "bet": float(p_bets_now[hi]) if hi < len(p_bets_now) else 1.0,
                         "active": False,
                     })

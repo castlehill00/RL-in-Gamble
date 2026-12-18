@@ -484,8 +484,8 @@ const App = {
 
     if (t.kind === "banker_niuniu") {
       phaseTag.textContent = t.stage_label;
-      const b0 = t.banker === 0 ? `<span class="badge badge-gold">庄家 ${t.banker_mult}x</span>` : (t.banker === 1 ? `<span class="badge badge-blue">闲家 ${t.player_mult}x</span>` : "");
-      const b1 = t.banker === 1 ? `<span class="badge badge-gold">庄家 ${t.banker_mult}x</span>` : (t.banker === 0 ? `<span class="badge badge-blue">闲家 ${t.player_mult}x</span>` : "");
+      const b0 = t.banker === 0 ? `<span class="badge badge-gold">庄家 ${t.banker_mult}x</span>` : (t.banker === 1 ? `<span class="badge badge-blue">闲家 ${t.stage < 3 ? "待压注" : t.player_mult + "x"}</span>` : "");
+      const b1 = t.banker === 1 ? `<span class="badge badge-gold">庄家 ${t.banker_mult}x</span>` : (t.banker === 0 ? `<span class="badge badge-blue">闲家 ${t.stage < 3 ? "待压注" : t.player_mult + "x"}</span>` : "");
       felt.innerHTML = `
         <div class="seat-zone ${!s.done && s.current_player === 1 ? "acting" : ""}">
           <div class="seat-head">
@@ -497,7 +497,7 @@ const App = {
 
         <div class="center-stage">
           <div class="pot-callout">
-            抢庄倍率：P0=${t.bids[0] >= 0 ? t.bids[0] + "x" : "?"} · P1=${t.bids[1] >= 0 ? t.bids[1] + "x" : "?"}${t.banker >= 0 ? ` · 杠杆：庄 ${t.banker_mult}x × 闲 ${t.player_mult}x` : ""}
+            抢庄倍率：P0=${t.bids[0] >= 0 ? t.bids[0] + "x" : "?"} · P1=${t.bids[1] >= 0 ? t.bids[1] + "x" : "?"}${t.banker >= 0 ? (t.stage < 3 ? ` · 庄 ${t.banker_mult}x · 待闲家压注` : ` · 杠杆：庄 ${t.banker_mult}x × 闲 ${t.player_mult}x`) : ""}
           </div>
         </div>
 
@@ -622,7 +622,7 @@ const App = {
         <div class="seat-zone ${!s.done && s.current_player === 0 ? "acting" : ""}">
           <div class="seat-head">
             <div class="seat-name">${p0Title}</div>
-            <span class="badge badge-green">我方 5 颗手骰</span>
+            <span class="badge badge-green">${s.mode === "human_vs_ai" ? "我方" : "P0 "} 5 颗手骰</span>
           </div>
           <div class="dice-row">
             ${t.p0_dice.map((d) => this.dieSvgHtml(d, t.highlight_face, t.highlight_wild, false)).join("")}

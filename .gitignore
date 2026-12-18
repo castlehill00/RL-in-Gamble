@@ -15,4 +15,5 @@ __pycache__/
 Thumbs.db
 ~$*.docx
 report/*.docx
+report/*.pdf
 scripts/build_word_report.py
