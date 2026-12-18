@@ -1,4 +1,4 @@
-"""Generate 9 focused, single-purpose 300-DPI figures for tight 1-to-1 report integration.
+"""Generate 8 focused, single-purpose 300-DPI experiment figures.
 
 Every figure is designed to pair directly with a single short analytical paragraph ("一图一议"):
   1. `tight_fig1_eda.png`          (Sec 2.2): 2-panel legal branching & heavy-tail payoff kurtosis.
@@ -9,7 +9,6 @@ Every figure is designed to pair directly with a single short analytical paragra
   6. `tight_fig6_ab_sweeps.png`    (Sec 4.4): 2-panel Controlled Exp A (Hidden 64/192/384) & Exp B (ent_coef 0/0.015/0.08).
   7. `tight_fig7_rq4_blackjack.png` (Sec 4.5): 2-panel Blackjack Hard-hand strategy matrix & Hi-Lo True Count bet ramp.
   8. `tight_fig8_rq4_imperfect.png` (Sec 4.5): 3-panel ZJH hand-percentile spectrum, Liar's Dice Zhai rate, Show Hand aggression.
-  9. `tight_fig9_ui_montage.png`   (Sec 5.2): 2x2 high-DPI showcase of 4 representative Web Arena game tables.
 """
 
 from __future__ import annotations
@@ -615,29 +614,6 @@ def gen_fig8_rq4_imperfect() -> None:
     _save(fig, "tight_fig8_rq4_imperfect")
 
 
-# ---------------------------------------------------------------------------
-# 9. Section 5.2: 2x2 Representative Web Arena Table Montage
-# ---------------------------------------------------------------------------
-def gen_fig9_ui_montage() -> None:
-    items = [
-        ("ui_blackjack.png", "(a) 21点：高真数 8× 算牌加注与牌靴透视"),
-        ("ui_hulhe.png", "(b) 单挑限注德扑：四轮公共牌对战与概率分布"),
-        ("ui_show_hand.png", "(c) 28张港式梭哈：明暗牌轮次与梭哈对决"),
-        ("ui_in_between.png", "(d) 射龙门：连续牌靴宽跨度控仓命中"),
-    ]
-    fig, axes = plt.subplots(2, 2, figsize=(6.4, 4.15))
-    for ax, (fname, title) in zip(axes.flatten(), items):
-        img_p = os.path.join(FIG_DIR, fname)
-        img = plt.imread(img_p)
-        ax.imshow(img)
-        ax.set_xticks([])
-        ax.set_yticks([])
-        ax.grid(False)
-        ax.set_title(title, fontsize=7.8, pad=3.5)
-    fig.subplots_adjust(wspace=0.06, hspace=0.14)
-    _save(fig, "tight_fig9_ui_montage")
-
-
 def main() -> None:
     gen_fig1_eda()
     gen_fig2_aligned_curves()
@@ -647,8 +623,7 @@ def main() -> None:
     gen_fig6_ab_sweeps()
     gen_fig7_rq4_blackjack()
     gen_fig8_rq4_imperfect()
-    gen_fig9_ui_montage()
-    print("All 9 tight single-purpose figures generated successfully!")
+    print("All 8 experiment figures generated successfully!")
 
 
 if __name__ == "__main__":

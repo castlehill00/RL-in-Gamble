@@ -99,7 +99,5 @@ python -m scripts.run_boost_experiments
 python -m scripts.evaluate_and_explain --device cpu --threads 4 --seed 80000
 python -m scripts.promote_and_reeval
 python -m scripts.run_long_aligned_curves
-python -m scripts.extract_replays_and_stats
-python -m scripts.capture_arena_screenshots   # 需本机安装 Edge 或 Chrome
-python -m scripts.generate_tight_figs
+python -m scripts.generate_tight_figs   # 重绘 8 张 Matplotlib 实验统计图 (tight_fig1~8)
 ```
