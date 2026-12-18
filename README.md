@@ -101,3 +101,9 @@ python -m scripts.promote_and_reeval
 python -m scripts.run_long_aligned_curves
 python -m scripts.generate_tight_figs   # 重绘 8 张 Matplotlib 实验统计图 (tight_fig1~8)
 ```
+
+---
+
+## 六、 免责声明
+
+本项目仅用于课程作业与强化学习/博弈论学术研究，不含任何真实资金交互，禁止用于任何形式的违法赌博用途。
