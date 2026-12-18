@@ -1,0 +1,6076 @@
+{
+  "diagnostics": {
+    "environment": {
+      "os": "Windows 10 (AMD64)",
+      "python": "3.11.9",
+      "cpu_logical_cores": 32,
+      "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "gpu_vram_gb": 8.0,
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6",
+      "pandas": "3.0.6",
+      "matplotlib": "3.11.2"
+    },
+    "models": [
+      {
+        "game": "blackjack",
+        "agent": "PPO-CountSizer",
+        "params": 0,
+        "ckpt_kb": 90.9,
+        "steps": 400013,
+        "elapsed_sec": null
+      },
+      {
+        "game": "blackjack",
+        "agent": "Masked-DQN",
+        "params": 163158,
+        "ckpt_kb": 324.1,
+        "steps": 240000,
+        "elapsed_sec": 1022.5
+      },
+      {
+        "game": "blackjack",
+        "agent": "Masked-PPO",
+        "params": 45579,
+        "ckpt_kb": 182.1,
+        "steps": 300076,
+        "elapsed_sec": 497.4
+      },
+      {
+        "game": "blackjack",
+        "agent": "PPO-Curriculum",
+        "params": 77131,
+        "ckpt_kb": 305.4,
+        "steps": 700028,
+        "elapsed_sec": null
+      },
+      {
+        "game": "in_between",
+        "agent": "Masked-DQN",
+        "params": 160830,
+        "ckpt_kb": 319.4,
+        "steps": 100000,
+        "elapsed_sec": 350.0
+      },
+      {
+        "game": "in_between",
+        "agent": "Masked-PPO",
+        "params": 44415,
+        "ckpt_kb": 177.5,
+        "steps": 140016,
+        "elapsed_sec": 228.7
+      },
+      {
+        "game": "in_between",
+        "agent": "NFSP",
+        "params": 205052,
+        "ckpt_kb": 493.1,
+        "steps": 140000,
+        "elapsed_sec": 741.6
+      },
+      {
+        "game": "banker_niuniu",
+        "agent": "Masked-DQN",
+        "params": 162964,
+        "ckpt_kb": 323.7,
+        "steps": 100000,
+        "elapsed_sec": 374.2
+      },
+      {
+        "game": "banker_niuniu",
+        "agent": "Masked-PPO",
+        "params": 45386,
+        "ckpt_kb": 181.4,
+        "steps": 140002,
+        "elapsed_sec": 257.1
+      },
+      {
+        "game": "banker_niuniu",
+        "agent": "NFSP",
+        "params": 208157,
+        "ckpt_kb": 501.0,
+        "steps": 140000,
+        "elapsed_sec": 796.1
+      },
+      {
+        "game": "banker_niuniu",
+        "agent": "Deep-CFR",
+        "params": 135579,
+        "ckpt_kb": 180.2,
+        "steps": 12600,
+        "elapsed_sec": 197.3
+      },
+      {
+        "game": "hulhe",
+        "agent": "Masked-DQN",
+        "params": 168008,
+        "ckpt_kb": 333.6,
+        "steps": 100000,
+        "elapsed_sec": 444.1
+      },
+      {
+        "game": "hulhe",
+        "agent": "PPO-NaiveSP",
+        "params": 47332,
+        "ckpt_kb": 189.0,
+        "steps": 140006,
+        "elapsed_sec": 345.2
+      },
+      {
+        "game": "hulhe",
+        "agent": "Masked-PPO",
+        "params": 47332,
+        "ckpt_kb": 189.0,
+        "steps": 140007,
+        "elapsed_sec": 384.1
+      },
+      {
+        "game": "hulhe",
+        "agent": "NFSP",
+        "params": 215147,
+        "ckpt_kb": 518.5,
+        "steps": 140000,
+        "elapsed_sec": 797.1
+      },
+      {
+        "game": "hulhe",
+        "agent": "Deep-CFR",
+        "params": 141417,
+        "ckpt_kb": 187.8,
+        "steps": 6720,
+        "elapsed_sec": 458.1
+      },
+      {
+        "game": "show_hand",
+        "agent": "Masked-DQN",
+        "params": 174992,
+        "ckpt_kb": 347.2,
+        "steps": 100000,
+        "elapsed_sec": 353.1
+      },
+      {
+        "game": "show_hand",
+        "agent": "Masked-PPO",
+        "params": 51208,
+        "ckpt_kb": 204.1,
+        "steps": 140010,
+        "elapsed_sec": 226.3
+      },
+      {
+        "game": "show_hand",
+        "agent": "NFSP",
+        "params": 226007,
+        "ckpt_kb": 547.3,
+        "steps": 140000,
+        "elapsed_sec": 739.0
+      },
+      {
+        "game": "show_hand",
+        "agent": "Deep-CFR",
+        "params": 153045,
+        "ckpt_kb": 202.9,
+        "steps": 6720,
+        "elapsed_sec": 369.6
+      },
+      {
+        "game": "zha_jin_hua",
+        "agent": "Masked-DQN",
+        "params": 164516,
+        "ckpt_kb": 326.7,
+        "steps": 100000,
+        "elapsed_sec": 363.4
+      },
+      {
+        "game": "zha_jin_hua",
+        "agent": "PPO-NaiveSP",
+        "params": 46162,
+        "ckpt_kb": 184.4,
+        "steps": 140002,
+        "elapsed_sec": 185.8
+      },
+      {
+        "game": "zha_jin_hua",
+        "agent": "Masked-PPO",
+        "params": 46162,
+        "ckpt_kb": 184.4,
+        "steps": 140009,
+        "elapsed_sec": 201.1
+      },
+      {
+        "game": "zha_jin_hua",
+        "agent": "NFSP",
+        "params": 210485,
+        "ckpt_kb": 507.3,
+        "steps": 140000,
+        "elapsed_sec": 791.3
+      },
+      {
+        "game": "zha_jin_hua",
+        "agent": "Deep-CFR",
+        "params": 137907,
+        "ckpt_kb": 183.2,
+        "steps": 7200,
+        "elapsed_sec": 162.9
+      },
+      {
+        "game": "liars_dice",
+        "agent": "Masked-DQN",
+        "params": 184304,
+        "ckpt_kb": 365.3,
+        "steps": 120000,
+        "elapsed_sec": 508.1
+      },
+      {
+        "game": "liars_dice",
+        "agent": "PPO-NaiveSP",
+        "params": 65848,
+        "ckpt_kb": 261.3,
+        "steps": 160007,
+        "elapsed_sec": 243.8
+      },
+      {
+        "game": "liars_dice",
+        "agent": "Masked-PPO",
+        "params": 65848,
+        "ckpt_kb": 261.2,
+        "steps": 160000,
+        "elapsed_sec": 258.9
+      },
+      {
+        "game": "liars_dice",
+        "agent": "NFSP",
+        "params": 249959,
+        "ckpt_kb": 622.8,
+        "steps": 160000,
+        "elapsed_sec": 1026.5
+      },
+      {
+        "game": "liars_dice",
+        "agent": "Deep-CFR",
+        "params": 196965,
+        "ckpt_kb": 260.0,
+        "steps": 6600,
+        "elapsed_sec": 123.2
+      }
+    ]
+  },
+  "replays": {
+    "blackjack": {
+      "game": "blackjack",
+      "seed": 202602,
+      "p0": "PPO-CountSizer",
+      "p1": "Heuristic",
+      "done": true,
+      "total_steps": 104,
+      "payoffs": [
+        -98.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 0.0,
+            "shoe_pos": 0,
+            "hands_played": 0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.34,
+            "shoe_pos": 4,
+            "hands_played": 0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 3,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.51,
+            "shoe_pos": 4,
+            "hands_played": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 4,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.34,
+            "shoe_pos": 8,
+            "hands_played": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 5,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.51,
+            "shoe_pos": 9,
+            "hands_played": 2
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 6,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.52,
+            "shoe_pos": 13,
+            "hands_played": 2
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 7,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.52,
+            "shoe_pos": 14,
+            "hands_played": 3
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 8,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.53,
+            "shoe_pos": 18,
+            "hands_played": 3
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 9,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.53,
+            "shoe_pos": 19,
+            "hands_played": 4
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 10,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.54,
+            "shoe_pos": 23,
+            "hands_played": 4
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 11,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.36,
+            "shoe_pos": 24,
+            "hands_played": 4
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 12,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.72,
+            "shoe_pos": 25,
+            "hands_played": 5
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 13,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.92,
+            "shoe_pos": 29,
+            "hands_played": 5
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 14,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.74,
+            "shoe_pos": 30,
+            "hands_played": 6
+          },
+          "info_outcome": "dealer_natural_bj",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 15,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.94,
+            "shoe_pos": 34,
+            "hands_played": 7
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 16,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.95,
+            "shoe_pos": 38,
+            "hands_played": 7
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 17,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -1.33,
+            "shoe_pos": 39,
+            "hands_played": 8
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 18,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 7,
+          "action_zh": "双倍 (Double)",
+          "top3": [
+            {
+              "label": "双倍 (Double)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -16.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.96,
+            "shoe_pos": 43,
+            "hands_played": 8
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -16.0
+        },
+        {
+          "step": 19,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.59,
+            "shoe_pos": 46,
+            "hands_played": 9
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 20,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": -0.2,
+            "shoe_pos": 50,
+            "hands_played": 9
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 21,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.0,
+            "shoe_pos": 51,
+            "hands_played": 9
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 22,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": -0.4,
+            "shoe_pos": 52,
+            "hands_played": 10
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 23,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.2,
+            "shoe_pos": 56,
+            "hands_played": 10
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 24,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.41,
+            "shoe_pos": 57,
+            "hands_played": 10
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 25,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.61,
+            "shoe_pos": 58,
+            "hands_played": 10
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 26,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.61,
+            "shoe_pos": 59,
+            "hands_played": 10
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 27,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 0.21,
+            "shoe_pos": 60,
+            "hands_played": 11
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 28,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.0,
+            "shoe_pos": 64,
+            "hands_played": 11
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 29,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.21,
+            "shoe_pos": 65,
+            "hands_played": 11
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 30,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 0.42,
+            "shoe_pos": 66,
+            "hands_played": 12
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 31,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.64,
+            "shoe_pos": 70,
+            "hands_played": 12
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 32,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.64,
+            "shoe_pos": 71,
+            "hands_played": 12
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 33,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.86,
+            "shoe_pos": 72,
+            "hands_played": 12
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 34,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 0.65,
+            "shoe_pos": 72,
+            "hands_played": 13
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 35,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.88,
+            "shoe_pos": 76,
+            "hands_played": 13
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 36,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 0.66,
+            "shoe_pos": 77,
+            "hands_played": 13
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 37,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.12,
+            "shoe_pos": 79,
+            "hands_played": 14
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 38,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.58,
+            "shoe_pos": 83,
+            "hands_played": 14
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 39,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.82,
+            "shoe_pos": 84,
+            "hands_played": 14
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 40,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.6,
+            "shoe_pos": 85,
+            "hands_played": 14
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 41,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.38,
+            "shoe_pos": 86,
+            "hands_played": 15
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 42,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.4,
+            "shoe_pos": 90,
+            "hands_played": 15
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 43,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.64,
+            "shoe_pos": 91,
+            "hands_played": 15
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 44,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.88,
+            "shoe_pos": 92,
+            "hands_played": 15
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 45,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.42,
+            "shoe_pos": 93,
+            "hands_played": 16
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 46,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 8,
+          "action_zh": "分牌 (Split)",
+          "top3": [
+            {
+              "label": "分牌 (Split)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.69,
+            "shoe_pos": 97,
+            "hands_played": 16
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 47,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.21,
+            "shoe_pos": 99,
+            "hands_played": 16
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 48,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -16.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.21,
+            "shoe_pos": 99,
+            "hands_played": 16
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -16.0
+        },
+        {
+          "step": 49,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.23,
+            "shoe_pos": 100,
+            "hands_played": 17
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 50,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.74,
+            "shoe_pos": 104,
+            "hands_played": 17
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 51,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.0,
+            "shoe_pos": 105,
+            "hands_played": 17
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 52,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.26,
+            "shoe_pos": 106,
+            "hands_played": 17
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 53,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.78,
+            "shoe_pos": 107,
+            "hands_played": 18
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 54,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.8,
+            "shoe_pos": 111,
+            "hands_played": 18
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 55,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.55,
+            "shoe_pos": 112,
+            "hands_played": 18
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 56,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.05,
+            "shoe_pos": 113,
+            "hands_played": 19
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 57,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.33,
+            "shoe_pos": 117,
+            "hands_played": 19
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 58,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.89,
+            "shoe_pos": 119,
+            "hands_played": 20
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 59,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.92,
+            "shoe_pos": 123,
+            "hands_played": 20
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 60,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.94,
+            "shoe_pos": 124,
+            "hands_played": 21
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 61,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.69,
+            "shoe_pos": 128,
+            "hands_played": 21
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 62,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.14,
+            "shoe_pos": 129,
+            "hands_played": 22
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 63,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.16,
+            "shoe_pos": 133,
+            "hands_played": 22
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 64,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.17,
+            "shoe_pos": 134,
+            "hands_played": 23
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 65,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.49,
+            "shoe_pos": 138,
+            "hands_played": 23
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 66,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.2,
+            "shoe_pos": 139,
+            "hands_played": 23
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 67,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.81,
+            "shoe_pos": 140,
+            "hands_played": 24
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 68,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.54,
+            "shoe_pos": 144,
+            "hands_played": 24
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 69,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 0,
+          "action_zh": "下注 1x",
+          "top3": [
+            {
+              "label": "下注 1x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 4x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.26,
+            "shoe_pos": 147,
+            "hands_played": 25
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 70,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 7,
+          "action_zh": "双倍 (Double)",
+          "top3": [
+            {
+              "label": "双倍 (Double)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -2.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.28,
+            "shoe_pos": 151,
+            "hands_played": 25
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -2.0
+        },
+        {
+          "step": 71,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.96,
+            "shoe_pos": 153,
+            "hands_played": 26
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 72,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.33,
+            "shoe_pos": 157,
+            "hands_played": 26
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 73,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.68,
+            "shoe_pos": 158,
+            "hands_played": 26
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 74,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.36,
+            "shoe_pos": 159,
+            "hands_played": 26
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 75,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.72,
+            "shoe_pos": 160,
+            "hands_played": 26
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 76,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 3.1,
+            "shoe_pos": 161,
+            "hands_played": 27
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 77,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 3.16,
+            "shoe_pos": 165,
+            "hands_played": 27
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 78,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 2.85,
+            "shoe_pos": 166,
+            "hands_played": 28
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 79,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 3.64,
+            "shoe_pos": 170,
+            "hands_played": 28
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 80,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 4.09,
+            "shoe_pos": 172,
+            "hands_played": 29
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 81,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 8,
+          "action_zh": "分牌 (Split)",
+          "top3": [
+            {
+              "label": "分牌 (Split)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -16.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 3.04,
+            "shoe_pos": 176,
+            "hands_played": 29
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -16.0
+        },
+        {
+          "step": 82,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 3.49,
+            "shoe_pos": 178,
+            "hands_played": 30
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 83,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 3.97,
+            "shoe_pos": 182,
+            "hands_played": 30
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 84,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 4.03,
+            "shoe_pos": 183,
+            "hands_played": 31
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 85,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 4.13,
+            "shoe_pos": 187,
+            "hands_played": 31
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 86,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 4.16,
+            "shoe_pos": 188,
+            "hands_played": 31
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 87,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 4.61,
+            "shoe_pos": 189,
+            "hands_played": 31
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 8.0
+        },
+        {
+          "step": 88,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 5.16,
+            "shoe_pos": 191,
+            "hands_played": 32
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 89,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 4.41,
+            "shoe_pos": 195,
+            "hands_played": 32
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 90,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 2,
+          "action_zh": "下注 4x",
+          "top3": [
+            {
+              "label": "下注 4x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 4.0,
+            "shoe_pos": 195,
+            "hands_played": 33
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 91,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -4.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 4.11,
+            "shoe_pos": 199,
+            "hands_played": 33
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -4.0
+        },
+        {
+          "step": 92,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 2,
+          "action_zh": "下注 4x",
+          "top3": [
+            {
+              "label": "下注 4x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 3.25,
+            "shoe_pos": 200,
+            "hands_played": 34
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 93,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            4.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.86,
+            "shoe_pos": 204,
+            "hands_played": 34
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 4.0
+        },
+        {
+          "step": 94,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 2,
+          "action_zh": "下注 4x",
+          "top3": [
+            {
+              "label": "下注 4x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 3.92,
+            "shoe_pos": 206,
+            "hands_played": 35
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 95,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 4.54,
+            "shoe_pos": 210,
+            "hands_played": 35
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 96,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 5,
+          "action_zh": "要牌 (Hit)",
+          "top3": [
+            {
+              "label": "要牌 (Hit)",
+              "prob": 1.0
+            },
+            {
+              "label": "停牌 (Stand)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 5.1,
+            "shoe_pos": 211,
+            "hands_played": 35
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 97,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 5.66,
+            "shoe_pos": 212,
+            "hands_played": 35
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 0.0
+        },
+        {
+          "step": 98,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 5.72,
+            "shoe_pos": 212,
+            "hands_played": 36
+          },
+          "info_outcome": "dealer_natural_bj",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 99,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 5.96,
+            "shoe_pos": 216,
+            "hands_played": 37
+          },
+          "info_outcome": "dealer_natural_bj",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 100,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 3,
+          "action_zh": "下注 8x",
+          "top3": [
+            {
+              "label": "下注 8x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -8.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 5.65,
+            "shoe_pos": 220,
+            "hands_played": 38
+          },
+          "info_outcome": "dealer_natural_bj",
+          "info_r3": null,
+          "info_hand_pnl": -8.0
+        },
+        {
+          "step": 101,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 2,
+          "action_zh": "下注 4x",
+          "top3": [
+            {
+              "label": "下注 4x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 3.55,
+            "shoe_pos": 224,
+            "hands_played": 39
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 102,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -4.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 2.45,
+            "shoe_pos": 228,
+            "hands_played": 39
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": -4.0
+        },
+        {
+          "step": 103,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 2,
+          "action_zh": "下注 4x",
+          "top3": [
+            {
+              "label": "下注 4x",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 1x",
+              "prob": 0.0
+            },
+            {
+              "label": "下注 2x",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0
+          ],
+          "ctx": {
+            "phase": "bet",
+            "true_count": 1.86,
+            "shoe_pos": 228,
+            "hands_played": 40
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 104,
+          "player": 0,
+          "agent": "PPO-CountSizer",
+          "action_id": 6,
+          "action_zh": "停牌 (Stand)",
+          "top3": [
+            {
+              "label": "停牌 (Stand)",
+              "prob": 1.0
+            },
+            {
+              "label": "要牌 (Hit)",
+              "prob": 0.0
+            },
+            {
+              "label": "双倍 (Double)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            4.0
+          ],
+          "ctx": {
+            "phase": "play",
+            "true_count": 1.28,
+            "shoe_pos": 232,
+            "hands_played": 40
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": 4.0
+        }
+      ],
+      "screenshot_steps": 77,
+      "highlight_step": 76
+    },
+    "hulhe": {
+      "game": "hulhe",
+      "seed": 202670,
+      "p0": "Masked-PPO",
+      "p1": "Deep-CFR",
+      "done": true,
+      "total_steps": 11,
+      "payoffs": [
+        14.0,
+        -14.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 2,
+          "action_zh": "下注 / 加注",
+          "top3": [
+            {
+              "label": "下注 / 加注",
+              "prob": 0.441
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.43
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.129
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 3.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 2,
+          "action_zh": "下注 / 加注",
+          "top3": [
+            {
+              "label": "下注 / 加注",
+              "prob": 0.818
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.171
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.011
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 6.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 3,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 2,
+          "action_zh": "下注 / 加注",
+          "top3": [
+            {
+              "label": "下注 / 加注",
+              "prob": 0.879
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.079
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.042
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 10.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 4,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 1,
+          "action_zh": "过牌 / 跟注",
+          "top3": [
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.668
+            },
+            {
+              "label": "下注 / 加注",
+              "prob": 0.327
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.005
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 14.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 5,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 1,
+          "action_zh": "过牌 / 跟注",
+          "top3": [
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.999
+            },
+            {
+              "label": "下注 / 加注",
+              "prob": 0.001
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 1,
+            "pot": 16.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 6,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 2,
+          "action_zh": "下注 / 加注",
+          "top3": [
+            {
+              "label": "下注 / 加注",
+              "prob": 0.858
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.142
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 1,
+            "pot": 16.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 7,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 1,
+          "action_zh": "过牌 / 跟注",
+          "top3": [
+            {
+              "label": "过牌 / 跟注",
+              "prob": 1.0
+            },
+            {
+              "label": "下注 / 加注",
+              "prob": 0.0
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 1,
+            "pot": 18.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 8,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 2,
+          "action_zh": "下注 / 加注",
+          "top3": [
+            {
+              "label": "下注 / 加注",
+              "prob": 0.648
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.352
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 2,
+            "pot": 20.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 9,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 1,
+          "action_zh": "过牌 / 跟注",
+          "top3": [
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.837
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.116
+            },
+            {
+              "label": "下注 / 加注",
+              "prob": 0.047
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 2,
+            "pot": 24.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 10,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 2,
+          "action_zh": "下注 / 加注",
+          "top3": [
+            {
+              "label": "下注 / 加注",
+              "prob": 0.998
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.002
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 3,
+            "pot": 28.0
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 11,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 0,
+          "action_zh": "弃牌 (Fold)",
+          "top3": [
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.495
+            },
+            {
+              "label": "过牌 / 跟注",
+              "prob": 0.492
+            },
+            {
+              "label": "下注 / 加注",
+              "prob": 0.013
+            }
+          ],
+          "rewards": [
+            14.0,
+            -14.0
+          ],
+          "ctx": {
+            "street": 3,
+            "pot": 32.0
+          },
+          "info_outcome": "fold_p1",
+          "info_r3": null,
+          "info_hand_pnl": null
+        }
+      ],
+      "p0_cards": [
+        "K♠",
+        "9♦"
+      ],
+      "p1_cards": [
+        "3♦",
+        "K♦"
+      ],
+      "board": [
+        "8♠",
+        "A♠",
+        "Q♣",
+        "9♠",
+        "6♠"
+      ],
+      "p0_cat": "同花",
+      "p1_cat": "高牌",
+      "screenshot_steps": 10
+    },
+    "show_hand": {
+      "game": "show_hand",
+      "seed": 202601,
+      "p0": "Masked-PPO",
+      "p1": "Deep-CFR",
+      "done": true,
+      "total_steps": 10,
+      "payoffs": [
+        50.0,
+        -50.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 1,
+          "action_zh": "过牌 (Check)",
+          "top3": [
+            {
+              "label": "过牌 (Check)",
+              "prob": 0.644
+            },
+            {
+              "label": "大加注 (+8)",
+              "prob": 0.159
+            },
+            {
+              "label": "小加注 (+2)",
+              "prob": 0.139
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 2.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 5,
+          "action_zh": "大加注 (+8)",
+          "top3": [
+            {
+              "label": "大加注 (+8)",
+              "prob": 0.345
+            },
+            {
+              "label": "过牌 (Check)",
+              "prob": 0.269
+            },
+            {
+              "label": "中加注 (+4)",
+              "prob": 0.213
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 2.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 3,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 2,
+          "action_zh": "跟注 (Call)",
+          "top3": [
+            {
+              "label": "跟注 (Call)",
+              "prob": 0.51
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.298
+            },
+            {
+              "label": "大加注 (+8)",
+              "prob": 0.142
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 0,
+            "pot": 10.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 4,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 5,
+          "action_zh": "大加注 (+8)",
+          "top3": [
+            {
+              "label": "大加注 (+8)",
+              "prob": 0.411
+            },
+            {
+              "label": "过牌 (Check)",
+              "prob": 0.256
+            },
+            {
+              "label": "中加注 (+4)",
+              "prob": 0.17
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 1,
+            "pot": 18.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 5,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 2,
+          "action_zh": "跟注 (Call)",
+          "top3": [
+            {
+              "label": "跟注 (Call)",
+              "prob": 0.91
+            },
+            {
+              "label": "大加注 (+8)",
+              "prob": 0.032
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.024
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 1,
+            "pot": 26.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 6,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 3,
+          "action_zh": "小加注 (+2)",
+          "top3": [
+            {
+              "label": "小加注 (+2)",
+              "prob": 0.294
+            },
+            {
+              "label": "过牌 (Check)",
+              "prob": 0.21
+            },
+            {
+              "label": "中加注 (+4)",
+              "prob": 0.187
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 2,
+            "pot": 34.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 7,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 2,
+          "action_zh": "跟注 (Call)",
+          "top3": [
+            {
+              "label": "跟注 (Call)",
+              "prob": 0.925
+            },
+            {
+              "label": "中加注 (+4)",
+              "prob": 0.024
+            },
+            {
+              "label": "梭哈 (All-in)",
+              "prob": 0.017
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 2,
+            "pot": 36.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 8,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 3,
+          "action_zh": "小加注 (+2)",
+          "top3": [
+            {
+              "label": "小加注 (+2)",
+              "prob": 0.369
+            },
+            {
+              "label": "中加注 (+4)",
+              "prob": 0.23
+            },
+            {
+              "label": "过牌 (Check)",
+              "prob": 0.201
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 3,
+            "pot": 38.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 9,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 6,
+          "action_zh": "梭哈 (All-in)",
+          "top3": [
+            {
+              "label": "梭哈 (All-in)",
+              "prob": 0.481
+            },
+            {
+              "label": "跟注 (Call)",
+              "prob": 0.462
+            },
+            {
+              "label": "中加注 (+4)",
+              "prob": 0.027
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "street": 3,
+            "pot": 40.0,
+            "speaker": 1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 10,
+          "player": 1,
+          "agent": "Deep-CFR",
+          "action_id": 2,
+          "action_zh": "跟注 (Call)",
+          "top3": [
+            {
+              "label": "跟注 (Call)",
+              "prob": 0.784
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.216
+            }
+          ],
+          "rewards": [
+            50.0,
+            -50.0
+          ],
+          "ctx": {
+            "street": 3,
+            "pot": 71.0,
+            "speaker": 1
+          },
+          "info_outcome": "showdown_p0",
+          "info_r3": null,
+          "info_hand_pnl": null
+        }
+      ],
+      "p0_cards": [
+        "9♣",
+        "K♥",
+        "T♣",
+        "J♣",
+        "Q♦"
+      ],
+      "p1_cards": [
+        "9♦",
+        "A♠",
+        "T♦",
+        "8♦",
+        "Q♠"
+      ],
+      "all_in": true,
+      "p0_cat": "顺子",
+      "p1_cat": "散牌",
+      "screenshot_steps": 9
+    },
+    "zha_jin_hua": {
+      "game": "zha_jin_hua",
+      "seed": 202607,
+      "p0": "Masked-PPO",
+      "p1": "Heuristic",
+      "done": true,
+      "total_steps": 14,
+      "payoffs": [
+        -113.0,
+        113.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "看牌 (Look)",
+          "top3": [
+            {
+              "label": "看牌 (Look)",
+              "prob": 1.0
+            },
+            {
+              "label": "闷跟 (半注)",
+              "prob": 0.0
+            },
+            {
+              "label": "闷加1档",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 1,
+            "pot": 2.0,
+            "seen": [
+              false,
+              false
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 6,
+          "action_zh": "看牌加2档",
+          "top3": [
+            {
+              "label": "看牌加2档",
+              "prob": 1.0
+            },
+            {
+              "label": "看牌跟注",
+              "prob": 0.0
+            },
+            {
+              "label": "看牌加1档",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 1,
+            "pot": 2.0,
+            "seen": [
+              false,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 3,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "看牌 (Look)",
+          "top3": [
+            {
+              "label": "看牌 (Look)",
+              "prob": 0.989
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.006
+            },
+            {
+              "label": "闷跟 (半注)",
+              "prob": 0.004
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 2,
+            "pot": 10.0,
+            "seen": [
+              false,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 4,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 5,
+          "action_zh": "看牌加1档",
+          "top3": [
+            {
+              "label": "看牌加1档",
+              "prob": 0.739
+            },
+            {
+              "label": "看牌跟注",
+              "prob": 0.232
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.029
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 2,
+            "pot": 10.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 5,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 1.0
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.0
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 3,
+            "pot": 26.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 6,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 0.767
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.144
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.089
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 4,
+            "pot": 42.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 7,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 1.0
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.0
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 5,
+            "pot": 58.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 8,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 0.67
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.259
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.071
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 6,
+            "pot": 74.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 9,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 1.0
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.0
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 7,
+            "pot": 90.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 10,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 0.581
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.362
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.057
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 8,
+            "pot": 106.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 11,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 1.0
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.0
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 9,
+            "pot": 122.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 12,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 0.505
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.447
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.048
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 10,
+            "pot": 138.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 13,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 4,
+          "action_zh": "看牌跟注",
+          "top3": [
+            {
+              "label": "看牌跟注",
+              "prob": 1.0
+            },
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.0
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 11,
+            "pot": 154.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 14,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 7,
+          "action_zh": "比牌 (双倍注)",
+          "top3": [
+            {
+              "label": "比牌 (双倍注)",
+              "prob": 0.525
+            },
+            {
+              "label": "看牌跟注",
+              "prob": 0.435
+            },
+            {
+              "label": "弃牌 (Fold)",
+              "prob": 0.041
+            }
+          ],
+          "rewards": [
+            -113.0,
+            113.0
+          ],
+          "ctx": {
+            "round": 12,
+            "pot": 170.0,
+            "seen": [
+              true,
+              true
+            ]
+          },
+          "info_outcome": "compare_win_p1",
+          "info_r3": null,
+          "info_hand_pnl": null
+        }
+      ],
+      "p0_cards": [
+        "A♦",
+        "9♥",
+        "9♠"
+      ],
+      "p1_cards": [
+        "5♠",
+        "3♠",
+        "6♠"
+      ],
+      "p0_cat": "对子",
+      "p1_cat": "金花",
+      "pot": 202.0,
+      "screenshot_steps": 13
+    },
+    "liars_dice": {
+      "game": "liars_dice",
+      "seed": 202603,
+      "p0": "Masked-PPO",
+      "p1": "Heuristic",
+      "done": true,
+      "total_steps": 6,
+      "payoffs": [
+        1.0,
+        -1.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 55,
+          "action_zh": "叫 1 个 6 点 (斋)",
+          "top3": [
+            {
+              "label": "叫 1 个 6 点 (斋)",
+              "prob": 0.321
+            },
+            {
+              "label": "叫 1 个 5 点 (普通)",
+              "prob": 0.086
+            },
+            {
+              "label": "叫 2 个 6 点 (斋)",
+              "prob": 0.082
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "zhai_ever": false,
+            "last_action": -1
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 9,
+          "action_zh": "叫 2 个 6 点 (普通)",
+          "top3": [
+            {
+              "label": "叫 2 个 6 点 (普通)",
+              "prob": 1.0
+            },
+            {
+              "label": "叫 2 个 2 点 (普通)",
+              "prob": 0.0
+            },
+            {
+              "label": "叫 2 个 3 点 (普通)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "zhai_ever": true,
+            "last_action": 55
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 3,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 14,
+          "action_zh": "叫 3 个 6 点 (普通)",
+          "top3": [
+            {
+              "label": "叫 3 个 6 点 (普通)",
+              "prob": 0.389
+            },
+            {
+              "label": "叫 4 个 6 点 (普通)",
+              "prob": 0.379
+            },
+            {
+              "label": "叫 2 个 6 点 (斋)",
+              "prob": 0.095
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "zhai_ever": true,
+            "last_action": 9
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 4,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 19,
+          "action_zh": "叫 4 个 6 点 (普通)",
+          "top3": [
+            {
+              "label": "叫 4 个 6 点 (普通)",
+              "prob": 1.0
+            },
+            {
+              "label": "叫 4 个 2 点 (普通)",
+              "prob": 0.0
+            },
+            {
+              "label": "叫 4 个 3 点 (普通)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "zhai_ever": true,
+            "last_action": 14
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 5,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 24,
+          "action_zh": "叫 5 个 6 点 (普通)",
+          "top3": [
+            {
+              "label": "叫 5 个 6 点 (普通)",
+              "prob": 0.937
+            },
+            {
+              "label": "叫 5 个 2 点 (普通)",
+              "prob": 0.037
+            },
+            {
+              "label": "叫 5 个 5 点 (普通)",
+              "prob": 0.014
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "zhai_ever": true,
+            "last_action": 19
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 6,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 110,
+          "action_zh": "开盅质疑 (Challenge)",
+          "top3": [
+            {
+              "label": "开盅质疑 (Challenge)",
+              "prob": 1.0
+            },
+            {
+              "label": "叫 6 个 2 点 (普通)",
+              "prob": 0.0
+            },
+            {
+              "label": "叫 6 个 3 点 (普通)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            1.0,
+            -1.0
+          ],
+          "ctx": {
+            "zhai_ever": true,
+            "last_action": 24
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        }
+      ],
+      "p0_dice": [
+        2,
+        6,
+        5,
+        5,
+        6
+      ],
+      "p1_dice": [
+        3,
+        6,
+        5,
+        1,
+        6
+      ],
+      "zhai_called": true,
+      "screenshot_steps": 5
+    },
+    "in_between": {
+      "game": "in_between",
+      "seed": 202601,
+      "p0": "Masked-PPO",
+      "p1": "Heuristic",
+      "done": true,
+      "total_steps": 22,
+      "payoffs": [
+        10.0,
+        -10.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 0.995
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.002
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.002
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 1,
+            "posts": [
+              7,
+              8
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.12,
+            "p_post": 0.12
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 2,
+            "posts": [
+              3,
+              9
+            ],
+            "pot": 8.0,
+            "ev_unit": -0.375,
+            "p_post": 0.125
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 3,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 0.555
+            },
+            {
+              "label": "全池 (All-Pot)",
+              "prob": 0.209
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.135
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 3,
+            "posts": [
+              1,
+              8
+            ],
+            "pot": 8.0,
+            "ev_unit": -0.152,
+            "p_post": 0.109
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 4,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 1,
+          "action_zh": "1/4 底池",
+          "top3": [
+            {
+              "label": "1/4 底池",
+              "prob": 1.0
+            },
+            {
+              "label": "不下注 (过)",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -1.0,
+            1.0
+          ],
+          "ctx": {
+            "round": 4,
+            "posts": [
+              1,
+              9
+            ],
+            "pot": 8.0,
+            "ev_unit": -0.0,
+            "p_post": 0.091
+          },
+          "info_outcome": "goal",
+          "info_r3": 4,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 5,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 0.776
+            },
+            {
+              "label": "全池 (All-Pot)",
+              "prob": 0.081
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.077
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 5,
+            "posts": [
+              4,
+              11
+            ],
+            "pot": 6.0,
+            "ev_unit": -0.195,
+            "p_post": 0.122
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 6,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 6,
+            "posts": [
+              2,
+              3
+            ],
+            "pot": 6.0,
+            "ev_unit": -1.128,
+            "p_post": 0.128
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 7,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 3,
+          "action_zh": "全池 (All-Pot)",
+          "top3": [
+            {
+              "label": "全池 (All-Pot)",
+              "prob": 0.929
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.056
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.011
+            }
+          ],
+          "rewards": [
+            3.0,
+            -3.0
+          ],
+          "ctx": {
+            "round": 7,
+            "posts": [
+              3,
+              13
+            ],
+            "pot": 6.0,
+            "ev_unit": 0.405,
+            "p_post": 0.108
+          },
+          "info_outcome": "goal",
+          "info_r3": 8,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 8,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 1,
+          "action_zh": "1/4 底池",
+          "top3": [
+            {
+              "label": "1/4 底池",
+              "prob": 1.0
+            },
+            {
+              "label": "不下注 (过)",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -1.0,
+            1.0
+          ],
+          "ctx": {
+            "round": 8,
+            "posts": [
+              5,
+              13
+            ],
+            "pot": 8.0,
+            "ev_unit": 0.088,
+            "p_post": 0.147
+          },
+          "info_outcome": "goal",
+          "info_r3": 11,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 9,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 3,
+          "action_zh": "全池 (All-Pot)",
+          "top3": [
+            {
+              "label": "全池 (All-Pot)",
+              "prob": 0.969
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.027
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.003
+            }
+          ],
+          "rewards": [
+            3.0,
+            -3.0
+          ],
+          "ctx": {
+            "round": 9,
+            "posts": [
+              1,
+              12
+            ],
+            "pot": 6.0,
+            "ev_unit": 0.484,
+            "p_post": 0.129
+          },
+          "info_outcome": "goal",
+          "info_r3": 7,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 10,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 10,
+            "posts": [
+              6,
+              8
+            ],
+            "pot": 8.0,
+            "ev_unit": -0.964,
+            "p_post": 0.107
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 11,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 0.998
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.001
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.001
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 11,
+            "posts": [
+              7,
+              9
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.077,
+            "p_post": 0.077
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 12,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 1,
+          "action_zh": "1/4 底池",
+          "top3": [
+            {
+              "label": "1/4 底池",
+              "prob": 1.0
+            },
+            {
+              "label": "不下注 (过)",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            -1.0,
+            1.0
+          ],
+          "ctx": {
+            "round": 12,
+            "posts": [
+              4,
+              12
+            ],
+            "pot": 8.0,
+            "ev_unit": 0.042,
+            "p_post": 0.125
+          },
+          "info_outcome": "goal",
+          "info_r3": 11,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 13,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 3,
+          "action_zh": "全池 (All-Pot)",
+          "top3": [
+            {
+              "label": "全池 (All-Pot)",
+              "prob": 0.832
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.112
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.032
+            }
+          ],
+          "rewards": [
+            3.0,
+            -3.0
+          ],
+          "ctx": {
+            "round": 13,
+            "posts": [
+              1,
+              10
+            ],
+            "pot": 6.0,
+            "ev_unit": 0.095,
+            "p_post": 0.143
+          },
+          "info_outcome": "goal",
+          "info_r3": 5,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 14,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 14,
+            "posts": [
+              2,
+              6
+            ],
+            "pot": 8.0,
+            "ev_unit": -0.778,
+            "p_post": 0.222
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 15,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 0.999
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 15,
+            "posts": [
+              12,
+              13
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.125,
+            "p_post": 0.125
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 16,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 16,
+            "posts": [
+              11,
+              12
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.0,
+            "p_post": 0.0
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 17,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 3,
+          "action_zh": "全池 (All-Pot)",
+          "top3": [
+            {
+              "label": "全池 (All-Pot)",
+              "prob": 0.866
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.098
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.022
+            }
+          ],
+          "rewards": [
+            4.0,
+            -4.0
+          ],
+          "ctx": {
+            "round": 17,
+            "posts": [
+              2,
+              10
+            ],
+            "pot": 8.0,
+            "ev_unit": 0.083,
+            "p_post": 0.25
+          },
+          "info_outcome": "goal",
+          "info_r3": 6,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 18,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 18,
+            "posts": [
+              10,
+              13
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.111,
+            "p_post": 0.111
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 19,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 0.999
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.001
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 19,
+            "posts": [
+              2,
+              4
+            ],
+            "pot": 8.0,
+            "ev_unit": -0.714,
+            "p_post": 0.0
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 20,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 20,
+            "posts": [
+              9,
+              10
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.0,
+            "p_post": 0.0
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 21,
+          "player": 0,
+          "agent": "Masked-PPO",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 21,
+            "posts": [
+              3,
+              5
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.333,
+            "p_post": 0.333
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 22,
+          "player": 1,
+          "agent": "Heuristic",
+          "action_id": 0,
+          "action_zh": "不下注 (过)",
+          "top3": [
+            {
+              "label": "不下注 (过)",
+              "prob": 1.0
+            },
+            {
+              "label": "1/4 底池",
+              "prob": 0.0
+            },
+            {
+              "label": "半池 (1/2)",
+              "prob": 0.0
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "round": 22,
+            "posts": [
+              5,
+              6
+            ],
+            "pot": 8.0,
+            "ev_unit": -1.0,
+            "p_post": 0.0
+          },
+          "info_outcome": "pass",
+          "info_r3": -1,
+          "info_hand_pnl": null
+        }
+      ],
+      "screenshot_steps": 7,
+      "highlight_step": 7
+    },
+    "banker_niuniu": {
+      "game": "banker_niuniu",
+      "seed": 202615,
+      "p0": "Deep-CFR",
+      "p1": "Masked-PPO",
+      "done": true,
+      "total_steps": 3,
+      "payoffs": [
+        -12.0,
+        12.0
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "player": 0,
+          "agent": "Deep-CFR",
+          "action_id": 0,
+          "action_zh": "不抢庄 (0x)",
+          "top3": [
+            {
+              "label": "不抢庄 (0x)",
+              "prob": 0.565
+            },
+            {
+              "label": "抢庄 1倍",
+              "prob": 0.384
+            },
+            {
+              "label": "抢庄 2倍",
+              "prob": 0.023
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "stage": 0,
+            "exp_mult": 1.17
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 2,
+          "player": 1,
+          "agent": "Masked-PPO",
+          "action_id": 4,
+          "action_zh": "抢庄 4倍",
+          "top3": [
+            {
+              "label": "抢庄 4倍",
+              "prob": 0.901
+            },
+            {
+              "label": "不抢庄 (0x)",
+              "prob": 0.064
+            },
+            {
+              "label": "抢庄 2倍",
+              "prob": 0.015
+            }
+          ],
+          "rewards": [
+            0.0,
+            0.0
+          ],
+          "ctx": {
+            "stage": 1,
+            "exp_mult": 1.85
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        },
+        {
+          "step": 3,
+          "player": 0,
+          "agent": "Deep-CFR",
+          "action_id": 5,
+          "action_zh": "压注 1倍",
+          "top3": [
+            {
+              "label": "压注 1倍",
+              "prob": 0.958
+            },
+            {
+              "label": "压注 2倍",
+              "prob": 0.031
+            },
+            {
+              "label": "压注 3倍",
+              "prob": 0.009
+            }
+          ],
+          "rewards": [
+            -12.0,
+            12.0
+          ],
+          "ctx": {
+            "stage": 2,
+            "exp_mult": 1.17
+          },
+          "info_outcome": "",
+          "info_r3": null,
+          "info_hand_pnl": null
+        }
+      ],
+      "p0_cards": [
+        "8♦",
+        "9♥",
+        "4♦",
+        "4♠",
+        "8♣"
+      ],
+      "p1_cards": [
+        "2♠",
+        "7♠",
+        "T♠",
+        "A♠",
+        "K♥"
+      ],
+      "bids": [
+        0,
+        4
+      ],
+      "banker": 1,
+      "banker_mult": 4,
+      "player_mult": 1,
+      "p0_cat": "牛三 (1x)",
+      "p1_cat": "牛牛 (3x)",
+      "screenshot_steps": 2
+    }
+  }
+}

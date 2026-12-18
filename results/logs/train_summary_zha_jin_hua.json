@@ -1,0 +1,80 @@
+{
+  "game": "zha_jin_hua",
+  "algos": {
+    "Masked-DQN": {
+      "elapsed_sec": 363.36,
+      "ckpt_path": "results\\models\\zha_jin_hua\\Masked-DQN.pt",
+      "log_path": "results\\logs\\zha_jin_hua_Masked-DQN.csv",
+      "final_metrics": {
+        "step": 100000,
+        "epsilon": 0.05,
+        "loss": 0.6248582297563553,
+        "ev_vs_rand": 5.98875,
+        "wr_vs_rand": 77.25,
+        "ev_vs_heur": -6.93375,
+        "wr_vs_heur": 51.0
+      }
+    },
+    "Masked-PPO": {
+      "elapsed_sec": 201.11,
+      "ckpt_path": "results\\models\\zha_jin_hua\\Masked-PPO.pt",
+      "log_path": "results\\logs\\zha_jin_hua_Masked-PPO.csv",
+      "final_metrics": {
+        "step": 140009,
+        "pg_loss": 0.007130925194360316,
+        "vf_loss": 1.126229204237461,
+        "entropy": 0.4743705689907074,
+        "ev_vs_rand": 2.2175,
+        "wr_vs_rand": 45.125,
+        "ev_vs_heur": 2.56875,
+        "wr_vs_heur": 35.75
+      }
+    },
+    "PPO-NaiveSP": {
+      "elapsed_sec": 185.78,
+      "ckpt_path": "results\\models\\zha_jin_hua\\PPO-NaiveSP.pt",
+      "log_path": "results\\logs\\zha_jin_hua_PPO-NaiveSP.csv",
+      "final_metrics": {
+        "step": 140002,
+        "pg_loss": -0.000311987609223241,
+        "vf_loss": 0.369613453745842,
+        "entropy": 0.2083980105817318,
+        "ev_vs_rand": 2.52375,
+        "wr_vs_rand": 59.5,
+        "ev_vs_heur": 1.15,
+        "wr_vs_heur": 35.75
+      }
+    },
+    "NFSP": {
+      "elapsed_sec": 791.28,
+      "ckpt_path": "results\\models\\zha_jin_hua\\NFSP.pt",
+      "log_path": "results\\logs\\zha_jin_hua_NFSP.csv",
+      "final_metrics": {
+        "step": 140000,
+        "rl_loss": 0.8087996569275856,
+        "sl_loss": 0.5663413505256176,
+        "ev_vs_rand": 5.5725,
+        "wr_vs_rand": 73.0,
+        "ev_vs_heur": -9.97125,
+        "wr_vs_heur": 48.875
+      }
+    },
+    "Deep-CFR": {
+      "elapsed_sec": 162.93,
+      "ckpt_path": "results\\models\\zha_jin_hua\\Deep-CFR.pt",
+      "log_path": "results\\logs\\zha_jin_hua_Deep-CFR.csv",
+      "final_metrics": {
+        "iteration": 30,
+        "step": 7200,
+        "adv_loss": 0.3894953548908234,
+        "strat_loss": 1.145256746326174,
+        "adv_buf_size": 49139,
+        "strat_buf_size": 68307,
+        "ev_vs_rand": 1.9825,
+        "wr_vs_rand": 54.375,
+        "ev_vs_heur": -1.97625,
+        "wr_vs_heur": 36.5
+      }
+    }
+  }
+}

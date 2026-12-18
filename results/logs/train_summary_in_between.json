@@ -1,0 +1,48 @@
+{
+  "game": "in_between",
+  "algos": {
+    "Masked-DQN": {
+      "elapsed_sec": 349.97,
+      "ckpt_path": "results\\models\\in_between\\Masked-DQN.pt",
+      "log_path": "results\\logs\\in_between_Masked-DQN.csv",
+      "final_metrics": {
+        "step": 100000,
+        "epsilon": 0.05,
+        "loss": 2.2716383403539657,
+        "ev_vs_rand": 58.26742520868778,
+        "wr_vs_rand": 58.5,
+        "ev_vs_heur": -29.21349993497133,
+        "wr_vs_heur": 37.25
+      }
+    },
+    "Masked-PPO": {
+      "elapsed_sec": 228.72,
+      "ckpt_path": "results\\models\\in_between\\Masked-PPO.pt",
+      "log_path": "results\\logs\\in_between_Masked-PPO.csv",
+      "final_metrics": {
+        "step": 140016,
+        "pg_loss": -0.001902585536299739,
+        "vf_loss": 0.6115230433642864,
+        "entropy": 0.22540737222880125,
+        "ev_vs_rand": 31.400450000464915,
+        "wr_vs_rand": 79.75,
+        "ev_vs_heur": 1.943049999475479,
+        "wr_vs_heur": 59.75
+      }
+    },
+    "NFSP": {
+      "elapsed_sec": 741.62,
+      "ckpt_path": "results\\models\\in_between\\NFSP.pt",
+      "log_path": "results\\logs\\in_between_NFSP.csv",
+      "final_metrics": {
+        "step": 140000,
+        "rl_loss": 2.2572873437404635,
+        "sl_loss": 0.5645731009542942,
+        "ev_vs_rand": 32.20297453910112,
+        "wr_vs_rand": 54.5,
+        "ev_vs_heur": -32.22924993634224,
+        "wr_vs_heur": 25.75
+      }
+    }
+  }
+}

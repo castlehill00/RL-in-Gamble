@@ -1,0 +1,80 @@
+{
+  "game": "hulhe",
+  "algos": {
+    "Masked-DQN": {
+      "elapsed_sec": 444.11,
+      "ckpt_path": "results\\models\\hulhe\\Masked-DQN.pt",
+      "log_path": "results\\logs\\hulhe_Masked-DQN.csv",
+      "final_metrics": {
+        "step": 100000,
+        "epsilon": 0.05,
+        "loss": 0.25844467982649805,
+        "ev_vs_rand": 3.765,
+        "wr_vs_rand": 81.16666666666667,
+        "ev_vs_heur": -3.2283333333333335,
+        "wr_vs_heur": 51.5
+      }
+    },
+    "Masked-PPO": {
+      "elapsed_sec": 384.12,
+      "ckpt_path": "results\\models\\hulhe\\Masked-PPO.pt",
+      "log_path": "results\\logs\\hulhe_Masked-PPO.csv",
+      "final_metrics": {
+        "step": 140007,
+        "pg_loss": -0.011381400458049029,
+        "vf_loss": 0.7677394226193428,
+        "entropy": 0.21769636496901512,
+        "ev_vs_rand": 2.2516666666666665,
+        "wr_vs_rand": 76.25,
+        "ev_vs_heur": -0.023333333333333334,
+        "wr_vs_heur": 52.0
+      }
+    },
+    "PPO-NaiveSP": {
+      "elapsed_sec": 345.17,
+      "ckpt_path": "results\\models\\hulhe\\PPO-NaiveSP.pt",
+      "log_path": "results\\logs\\hulhe_PPO-NaiveSP.csv",
+      "final_metrics": {
+        "step": 140006,
+        "pg_loss": 0.0019266500603407621,
+        "vf_loss": 0.5889949128031731,
+        "entropy": 0.24482367932796478,
+        "ev_vs_rand": 1.47,
+        "wr_vs_rand": 68.41666666666667,
+        "ev_vs_heur": -0.29,
+        "wr_vs_heur": 52.833333333333336
+      }
+    },
+    "NFSP": {
+      "elapsed_sec": 797.07,
+      "ckpt_path": "results\\models\\hulhe\\NFSP.pt",
+      "log_path": "results\\logs\\hulhe_NFSP.csv",
+      "final_metrics": {
+        "step": 140000,
+        "rl_loss": 0.36825325205922127,
+        "sl_loss": 0.2964880508184433,
+        "ev_vs_rand": 3.36,
+        "wr_vs_rand": 80.5,
+        "ev_vs_heur": -3.4466666666666668,
+        "wr_vs_heur": 49.75
+      }
+    },
+    "Deep-CFR": {
+      "elapsed_sec": 458.12,
+      "ckpt_path": "results\\models\\hulhe\\Deep-CFR.pt",
+      "log_path": "results\\logs\\hulhe_Deep-CFR.csv",
+      "final_metrics": {
+        "iteration": 28,
+        "step": 6720,
+        "adv_loss": 0.28992817635751433,
+        "strat_loss": 0.5477661606669426,
+        "adv_buf_size": 118941,
+        "strat_buf_size": 150000,
+        "ev_vs_rand": 0.8516666666666667,
+        "wr_vs_rand": 49.25,
+        "ev_vs_heur": -0.5933333333333334,
+        "wr_vs_heur": 34.333333333333336
+      }
+    }
+  }
+}

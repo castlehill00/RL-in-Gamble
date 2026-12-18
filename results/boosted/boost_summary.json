@@ -1,0 +1,364 @@
+{
+  "elapsed_total_sec": 1694.7,
+  "results": [
+    {
+      "job": "blackjack_PPO-CountSizer",
+      "elapsed_sec": 1404.2,
+      "metrics": {
+        "n_shoes": 1200.0,
+        "n_hands": 52275.0,
+        "ev_per_hand": -0.0359636537541846,
+        "ev_per_100": -3.5963653754184604,
+        "ci95_per_100": 3.914139555713989,
+        "roi_pct": -0.899091343854615,
+        "avg_bet": 4.0,
+        "shoe_mean": -1.5666666666666667,
+        "shoe_std": 29.686341790272657,
+        "sharpe_shoe": -0.05277398869847538,
+        "max_drawdown": 2122.0,
+        "basic_strat_agree": 100.0
+      },
+      "tc_ramp": {
+        "-4": 4.0,
+        "-3": 4.0,
+        "-2": 4.0,
+        "-1": 4.0,
+        "0": 4.0,
+        "1": 4.0,
+        "2": 4.0,
+        "3": 4.0,
+        "4": 4.0,
+        "5": 4.0,
+        "6": 4.0
+      }
+    },
+    {
+      "job": "blackjack_PPO-Curriculum",
+      "elapsed_sec": 1690.2,
+      "stage1_metrics": {
+        "n_shoes": 1200.0,
+        "n_hands": 52300.0,
+        "ev_per_hand": -0.2218738049713193,
+        "ev_per_100": -22.18738049713193,
+        "ci95_per_100": 6.429801558220134,
+        "roi_pct": -3.022922001630773,
+        "avg_bet": 7.339713193116634,
+        "shoe_mean": -9.67,
+        "shoe_std": 49.199460701651326,
+        "sharpe_shoe": -0.19654686982595254,
+        "max_drawdown": 11753.0,
+        "basic_strat_agree": 80.77674236928743
+      },
+      "stage2_metrics": {
+        "n_shoes": 1200.0,
+        "n_hands": 52342.0,
+        "ev_per_hand": -0.027683313591379773,
+        "ev_per_100": -2.7683313591379775,
+        "ci95_per_100": 0.8522808683029278,
+        "roi_pct": -2.768331359137977,
+        "avg_bet": 1.0,
+        "shoe_mean": -1.2075,
+        "shoe_std": 6.449569268563599,
+        "sharpe_shoe": -0.1872218047201015,
+        "max_drawdown": 1457.0,
+        "basic_strat_agree": 80.72460932039921
+      }
+    },
+    {
+      "job": "hulhe_Masked-PPO",
+      "game": "hulhe",
+      "hidden": 384,
+      "steps": 480000,
+      "elapsed_sec": 1235.1,
+      "vs_heur": {
+        "mean_ev": 0.204,
+        "ci95": 0.26524806799371786,
+        "std_pair": 4.279530815404884,
+        "win_rate": 54.95,
+        "hand_win_rate": 46.05,
+        "n_episodes": 2000.0
+      },
+      "vs_rand": {
+        "mean_ev": 1.2565,
+        "ci95": 0.29526447143603307,
+        "std_pair": 4.763817560528531,
+        "win_rate": 59.05,
+        "hand_win_rate": 54.9,
+        "n_episodes": 2000.0
+      },
+      "vs_old_ppo": {
+        "mean_ev": 0.5715,
+        "ci95": 0.3154512545234208,
+        "std_pair": 5.0895125257729745,
+        "win_rate": 56.35,
+        "hand_win_rate": 35.475,
+        "n_episodes": 2000.0
+      },
+      "br": {
+        "exploitability_ev": 0.687,
+        "raw_br_ev": 0.687,
+        "ci95": 0.3612,
+        "br_winrate": 58.85
+      }
+    },
+    {
+      "job": "zha_jin_hua_Masked-PPO",
+      "game": "zha_jin_hua",
+      "hidden": 384,
+      "steps": 450000,
+      "elapsed_sec": 777.3,
+      "vs_heur": {
+        "mean_ev": 3.5473333333333334,
+        "ci95": 0.5958215736137169,
+        "std_pair": 11.773505264882766,
+        "win_rate": 58.06666666666667,
+        "hand_win_rate": 42.46666666666667,
+        "n_episodes": 3000.0
+      },
+      "vs_rand": {
+        "mean_ev": 3.108,
+        "ci95": 0.42561746672929984,
+        "std_pair": 8.410251839273304,
+        "win_rate": 61.8,
+        "hand_win_rate": 57.13333333333333,
+        "n_episodes": 3000.0
+      },
+      "vs_old_ppo": {
+        "mean_ev": 0.8726666666666667,
+        "ci95": 0.35657202241276015,
+        "std_pair": 7.04590563534754,
+        "win_rate": 55.7,
+        "hand_win_rate": 56.833333333333336,
+        "n_episodes": 3000.0
+      },
+      "br": {
+        "exploitability_ev": 0.0,
+        "raw_br_ev": -0.7805,
+        "ci95": 0.244,
+        "br_winrate": 29.75
+      }
+    },
+    {
+      "job": "liars_dice_Masked-PPO",
+      "game": "liars_dice",
+      "hidden": 384,
+      "steps": 450000,
+      "elapsed_sec": 904.7,
+      "vs_heur": {
+        "mean_ev": 0.23,
+        "ci95": 0.036764733342943993,
+        "std_pair": 0.7264755100254011,
+        "win_rate": 61.5,
+        "hand_win_rate": 61.5,
+        "n_episodes": 3000.0
+      },
+      "vs_rand": {
+        "mean_ev": 0.9786666666666667,
+        "ci95": 0.007312353861281097,
+        "std_pair": 0.14449298329753668,
+        "win_rate": 98.93333333333334,
+        "hand_win_rate": 98.93333333333334,
+        "n_episodes": 3000.0
+      },
+      "vs_old_ppo": {
+        "mean_ev": 0.17066666666666666,
+        "ci95": 0.03238607886754454,
+        "std_pair": 0.63995277603551,
+        "win_rate": 58.53333333333333,
+        "hand_win_rate": 58.53333333333333,
+        "n_episodes": 3000.0
+      },
+      "br": {
+        "exploitability_ev": 0.464,
+        "raw_br_ev": 0.464,
+        "ci95": 0.0399,
+        "br_winrate": 73.2
+      }
+    },
+    {
+      "job": "in_between_Masked-PPO",
+      "game": "in_between",
+      "hidden": 256,
+      "steps": 420000,
+      "elapsed_sec": 797.2,
+      "vs_heur": {
+        "mean_ev": 1.9999899977445603,
+        "ci95": 1.6073664155381397,
+        "std_pair": 12.966680886635672,
+        "win_rate": 70.2,
+        "hand_win_rate": 61.2,
+        "n_episodes": 500.0
+      },
+      "vs_rand": {
+        "mean_ev": -114.32749994242191,
+        "ci95": 312.25929769586145,
+        "std_pair": 2519.006635927271,
+        "win_rate": 84.0,
+        "hand_win_rate": 79.6,
+        "n_episodes": 500.0
+      },
+      "vs_old_ppo": {
+        "mean_ev": -3.6977499998807906,
+        "ci95": 4.593105749255726,
+        "std_pair": 37.0527441368937,
+        "win_rate": 50.8,
+        "hand_win_rate": 49.7,
+        "n_episodes": 500.0
+      },
+      "br": {
+        "exploitability_ev": 7.9305,
+        "raw_br_ev": 7.9305,
+        "ci95": 10.1616,
+        "br_winrate": 46.0
+      }
+    },
+    {
+      "job": "banker_niuniu_Masked-PPO",
+      "game": "banker_niuniu",
+      "hidden": 256,
+      "steps": 400000,
+      "elapsed_sec": 884.4,
+      "vs_heur": {
+        "mean_ev": 0.33725,
+        "ci95": 0.11138757287036107,
+        "std_pair": 2.541532497824885,
+        "win_rate": 56.0,
+        "hand_win_rate": 50.0,
+        "n_episodes": 4000.0
+      },
+      "vs_rand": {
+        "mean_ev": 1.47125,
+        "ci95": 0.27492030124883465,
+        "std_pair": 6.272862061093006,
+        "win_rate": 60.725,
+        "hand_win_rate": 50.0,
+        "n_episodes": 4000.0
+      },
+      "vs_old_ppo": {
+        "mean_ev": 0.1255,
+        "ci95": 0.16317073426261214,
+        "std_pair": 3.723069936221988,
+        "win_rate": 51.1,
+        "hand_win_rate": 50.0,
+        "n_episodes": 4000.0
+      },
+      "br": {
+        "exploitability_ev": 0.0,
+        "raw_br_ev": -0.085,
+        "ci95": 0.2303,
+        "br_winrate": 44.9
+      }
+    },
+    {
+      "job": "hulhe_Deep-CFR",
+      "game": "hulhe",
+      "iters": 42,
+      "travs_per_iter": 130,
+      "elapsed_sec": 1180.5,
+      "vs_heur": {
+        "mean_ev": -0.532,
+        "ci95": 0.32727290966653505,
+        "std_pair": 5.280243933759122,
+        "win_rate": 45.15,
+        "hand_win_rate": 48.75,
+        "n_episodes": 2000.0
+      },
+      "vs_rand": {
+        "mean_ev": 1.4755,
+        "ci95": 0.33769013855841273,
+        "std_pair": 5.4483162307267,
+        "win_rate": 61.95,
+        "hand_win_rate": 65.2,
+        "n_episodes": 2000.0
+      },
+      "vs_old_cfr": {
+        "mean_ev": 0.352,
+        "ci95": 0.34757601297212676,
+        "std_pair": 5.607815617510975,
+        "win_rate": 60.8,
+        "hand_win_rate": 67.4,
+        "n_episodes": 2000.0
+      },
+      "br": {
+        "exploitability_ev": 0.394,
+        "raw_br_ev": 0.394,
+        "ci95": 0.3837,
+        "br_winrate": 48.95
+      }
+    },
+    {
+      "job": "zha_jin_hua_Deep-CFR",
+      "game": "zha_jin_hua",
+      "iters": 55,
+      "travs_per_iter": 200,
+      "elapsed_sec": 830.4,
+      "vs_heur": {
+        "mean_ev": -0.107,
+        "ci95": 0.7717341659412693,
+        "std_pair": 15.249559042805139,
+        "win_rate": 50.8,
+        "hand_win_rate": 40.36666666666667,
+        "n_episodes": 3000.0
+      },
+      "vs_rand": {
+        "mean_ev": 1.7203333333333333,
+        "ci95": 0.3758033982743479,
+        "std_pair": 7.425919913085217,
+        "win_rate": 60.266666666666666,
+        "hand_win_rate": 55.2,
+        "n_episodes": 3000.0
+      },
+      "vs_old_cfr": {
+        "mean_ev": 1.1776666666666666,
+        "ci95": 0.9900002075157882,
+        "std_pair": 19.56252202270681,
+        "win_rate": 52.03333333333333,
+        "hand_win_rate": 51.63333333333333,
+        "n_episodes": 3000.0
+      },
+      "br": {
+        "exploitability_ev": 12.2012,
+        "raw_br_ev": 12.2012,
+        "ci95": 2.738,
+        "br_winrate": 59.65
+      }
+    },
+    {
+      "job": "liars_dice_Deep-CFR",
+      "game": "liars_dice",
+      "iters": 55,
+      "travs_per_iter": 180,
+      "elapsed_sec": 1292.1,
+      "vs_heur": {
+        "mean_ev": -0.14933333333333335,
+        "ci95": 0.03327639883650161,
+        "std_pair": 0.657545604671054,
+        "win_rate": 42.53333333333333,
+        "hand_win_rate": 42.53333333333333,
+        "n_episodes": 3000.0
+      },
+      "vs_rand": {
+        "mean_ev": 0.9613333333333334,
+        "ci95": 0.009930437424254635,
+        "std_pair": 0.1962266263504749,
+        "win_rate": 98.06666666666666,
+        "hand_win_rate": 98.06666666666666,
+        "n_episodes": 3000.0
+      },
+      "vs_old_cfr": {
+        "mean_ev": 0.18466666666666667,
+        "ci95": 0.0344684533110968,
+        "std_pair": 0.6811007430786009,
+        "win_rate": 59.233333333333334,
+        "hand_win_rate": 59.233333333333334,
+        "n_episodes": 3000.0
+      },
+      "br": {
+        "exploitability_ev": 0.017,
+        "raw_br_ev": 0.017,
+        "ci95": 0.042,
+        "br_winrate": 50.85
+      }
+    }
+  ]
+}

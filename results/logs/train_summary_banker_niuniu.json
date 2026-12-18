@@ -1,0 +1,65 @@
+{
+  "game": "banker_niuniu",
+  "algos": {
+    "Masked-DQN": {
+      "elapsed_sec": 374.23,
+      "ckpt_path": "results\\models\\banker_niuniu\\Masked-DQN.pt",
+      "log_path": "results\\logs\\banker_niuniu_Masked-DQN.csv",
+      "final_metrics": {
+        "step": 100000,
+        "epsilon": 0.05,
+        "loss": 0.36613865330815315,
+        "ev_vs_rand": 1.0208333333333333,
+        "wr_vs_rand": 50.0,
+        "ev_vs_heur": -0.9608333333333333,
+        "wr_vs_heur": 50.0
+      }
+    },
+    "Masked-PPO": {
+      "elapsed_sec": 257.13,
+      "ckpt_path": "results\\models\\banker_niuniu\\Masked-PPO.pt",
+      "log_path": "results\\logs\\banker_niuniu_Masked-PPO.csv",
+      "final_metrics": {
+        "step": 140002,
+        "pg_loss": -0.0029086958772192397,
+        "vf_loss": 0.21692037334044775,
+        "entropy": 0.40647164980570477,
+        "ev_vs_rand": 1.1508333333333334,
+        "wr_vs_rand": 50.0,
+        "ev_vs_heur": 0.2175,
+        "wr_vs_heur": 50.0
+      }
+    },
+    "NFSP": {
+      "elapsed_sec": 796.14,
+      "ckpt_path": "results\\models\\banker_niuniu\\NFSP.pt",
+      "log_path": "results\\logs\\banker_niuniu_NFSP.csv",
+      "final_metrics": {
+        "step": 140000,
+        "rl_loss": 0.43463254913687704,
+        "sl_loss": 0.9658748212456704,
+        "ev_vs_rand": 0.26416666666666666,
+        "wr_vs_rand": 50.0,
+        "ev_vs_heur": -0.8916666666666667,
+        "wr_vs_heur": 50.0
+      }
+    },
+    "Deep-CFR": {
+      "elapsed_sec": 197.33,
+      "ckpt_path": "results\\models\\banker_niuniu\\Deep-CFR.pt",
+      "log_path": "results\\logs\\banker_niuniu_Deep-CFR.csv",
+      "final_metrics": {
+        "iteration": 35,
+        "step": 12600,
+        "adv_loss": 0.24999745053549607,
+        "strat_loss": 0.8564282900094986,
+        "adv_buf_size": 35032,
+        "strat_buf_size": 78368,
+        "ev_vs_rand": 1.4783333333333333,
+        "wr_vs_rand": 50.0,
+        "ev_vs_heur": 0.055,
+        "wr_vs_heur": 50.0
+      }
+    }
+  }
+}

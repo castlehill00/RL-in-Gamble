@@ -1,0 +1,16 @@
+game,display_name,paradigm,policy,episodes,transitions,obs_dim,action_dim,avg_steps,avg_legal_actions,entropy_bits,norm_entropy,payoff_mean,payoff_std,skewness,excess_kurtosis,var_5pct,cvar_5pct,min_payoff,max_payoff
+blackjack,21点 (6副牌S17),Paradigm I: Deck-Memory Stochastic MDP,Random,400,39378,32,10,98.44,4.38,3.207,0.966,-2.2582,8.136,0.105,2.368,-16.0,-20.32,-60.0,36.0
+blackjack,21点 (6副牌S17),Paradigm I: Deck-Memory Stochastic MDP,Heuristic,400,39996,32,10,99.99,4.17,1.897,0.571,-0.0007,1.1386,0.173,-1.027,-1.0,-1.103,-5.0,5.0
+blackjack,21点 (6副牌S17),Paradigm I: Deck-Memory Stochastic MDP,BasicStrat+HiLo,400,39996,32,10,99.99,4.17,2.323,0.699,0.0434,3.2316,0.91,21.072,-2.0,-4.457,-48.0,48.0
+in_between,射龙门 (连续发牌),Paradigm I: Deck-Memory Stochastic MDP,Random,1200,22137,26,10,18.45,4.17,2.312,0.696,-26.4989,403.5232,7.306,1274.943,-135.03,-618.509,-12150.0,24300.0
+in_between,射龙门 (连续发牌),Paradigm I: Deck-Memory Stochastic MDP,Heuristic,1200,27363,26,10,22.8,4.18,1.255,0.378,1.904,6.955,-0.083,22.502,-8.0,-12.742,-75.0,100.0
+banker_niuniu,明牌抢庄牛牛,Paradigm II: Combinatorial Multiplier Game,Random,10000,30000,32,9,3.0,4.67,3.133,0.988,-0.0497,16.6791,0.012,1.722,-27.0,-38.339,-75.0,75.0
+banker_niuniu,明牌抢庄牛牛,Paradigm II: Combinatorial Multiplier Game,Heuristic,10000,30000,32,9,3.0,4.67,2.432,0.767,-0.027,6.0347,-0.035,6.145,-12.0,-14.679,-40.0,36.0
+hulhe,单挑限注德扑 (HULHE),Paradigm III: Imperfect-Information Game,Random,6000,26213,48,3,4.37,2.61,1.526,0.963,0.1858,6.7396,0.099,2.756,-10.0,-14.38,-30.0,34.0
+hulhe,单挑限注德扑 (HULHE),Paradigm III: Imperfect-Information Game,Heuristic,6000,54852,48,3,9.14,2.38,1.106,0.698,0.0183,14.4793,-0.086,2.026,-26.0,-35.145,-50.0,50.0
+show_hand,港式梭哈 (28张真规),Paradigm III: Imperfect-Information Game,Random,6000,34931,64,7,5.82,4.36,2.66,0.948,-0.0682,20.4058,-0.037,0.877,-39.0,-48.673,-50.0,50.0
+show_hand,港式梭哈 (28张真规),Paradigm III: Imperfect-Information Game,Heuristic,6000,40390,64,7,6.73,4.48,0.967,0.344,0.1198,5.7312,2.034,65.575,-3.0,-7.806,-50.0,50.0
+zha_jin_hua,炸金花 (闷看比牌),Paradigm III: Imperfect-Information Game,Random,8000,26225,36,9,3.28,4.61,2.947,0.93,-0.1065,11.7048,-0.166,6.738,-19.0,-29.258,-73.0,73.0
+zha_jin_hua,炸金花 (闷看比牌),Paradigm III: Imperfect-Information Game,Heuristic,8000,43666,36,9,5.46,4.23,2.093,0.66,-0.0195,39.1634,-0.386,19.058,-41.0,-85.099,-241.0,241.0
+liars_dice,大话骰 (10骰含斋),Paradigm III: Imperfect-Information Game,Random,8000,42784,36,111,5.35,40.7,5.426,0.799,-0.0073,1.0,0.015,-2.0,-1.0,-1.0,-1.0,1.0
+liars_dice,大话骰 (10骰含斋),Paradigm III: Imperfect-Information Game,Heuristic,8000,71009,36,111,8.88,96.81,4.807,0.707,0.0123,0.9999,-0.025,-1.999,-1.0,-1.0,-1.0,1.0

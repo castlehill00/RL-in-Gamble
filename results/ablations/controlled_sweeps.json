@@ -1,0 +1,417 @@
+{
+  "aligned_2p": [
+    {
+      "game": "hulhe",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 741.34
+    },
+    {
+      "game": "hulhe",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 392.48
+    },
+    {
+      "game": "hulhe",
+      "algo": "NFSP",
+      "points": 13,
+      "elapsed_sec": 908.19
+    },
+    {
+      "game": "hulhe",
+      "algo": "PPO-NaiveSP",
+      "points": 13,
+      "elapsed_sec": 383.46
+    },
+    {
+      "game": "hulhe",
+      "algo": "Deep-CFR",
+      "points": 7,
+      "elapsed_sec": 765.1
+    },
+    {
+      "game": "show_hand",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 568.83
+    },
+    {
+      "game": "show_hand",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 214.84
+    },
+    {
+      "game": "show_hand",
+      "algo": "NFSP",
+      "points": 13,
+      "elapsed_sec": 760.18
+    },
+    {
+      "game": "show_hand",
+      "algo": "Deep-CFR",
+      "points": 7,
+      "elapsed_sec": 423.62
+    },
+    {
+      "game": "zha_jin_hua",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 574.2
+    },
+    {
+      "game": "zha_jin_hua",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 188.71
+    },
+    {
+      "game": "zha_jin_hua",
+      "algo": "NFSP",
+      "points": 13,
+      "elapsed_sec": 786.68
+    },
+    {
+      "game": "zha_jin_hua",
+      "algo": "PPO-NaiveSP",
+      "points": 13,
+      "elapsed_sec": 199.88
+    },
+    {
+      "game": "zha_jin_hua",
+      "algo": "Deep-CFR",
+      "points": 7,
+      "elapsed_sec": 192.76
+    },
+    {
+      "game": "liars_dice",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 646.83
+    },
+    {
+      "game": "liars_dice",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 244.98
+    },
+    {
+      "game": "liars_dice",
+      "algo": "NFSP",
+      "points": 13,
+      "elapsed_sec": 902.3
+    },
+    {
+      "game": "liars_dice",
+      "algo": "PPO-NaiveSP",
+      "points": 13,
+      "elapsed_sec": 226.51
+    },
+    {
+      "game": "liars_dice",
+      "algo": "Deep-CFR",
+      "points": 7,
+      "elapsed_sec": 230.26
+    },
+    {
+      "game": "in_between",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 555.76
+    },
+    {
+      "game": "in_between",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 256.46
+    },
+    {
+      "game": "in_between",
+      "algo": "NFSP",
+      "points": 13,
+      "elapsed_sec": 703.17
+    },
+    {
+      "game": "banker_niuniu",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 589.9
+    },
+    {
+      "game": "banker_niuniu",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 275.88
+    },
+    {
+      "game": "banker_niuniu",
+      "algo": "NFSP",
+      "points": 13,
+      "elapsed_sec": 697.11
+    },
+    {
+      "game": "banker_niuniu",
+      "algo": "Deep-CFR",
+      "points": 7,
+      "elapsed_sec": 182.26
+    }
+  ],
+  "aligned_bj": [
+    {
+      "game": "blackjack",
+      "algo": "Masked-DQN",
+      "points": 13,
+      "elapsed_sec": 961.07
+    },
+    {
+      "game": "blackjack",
+      "algo": "Masked-PPO",
+      "points": 13,
+      "elapsed_sec": 485.15
+    },
+    {
+      "game": "blackjack",
+      "algo": "PPO-Curriculum",
+      "points": 13,
+      "elapsed_sec": 492.56
+    },
+    {
+      "game": "blackjack",
+      "algo": "PPO-CountSizer",
+      "points": 13,
+      "elapsed_sec": 450.73
+    }
+  ],
+  "controlled_sweeps": [
+    {
+      "exp_tag": "ExpA_Scale",
+      "game": "zha_jin_hua",
+      "hidden": 64,
+      "ent_coef": 0.015,
+      "n_params": 7250,
+      "train_sec": 178.1,
+      "wr_vs_rand": 77.9,
+      "ev_vs_rand": 6.526,
+      "wr_vs_heur": 38.2,
+      "ev_vs_heur": -9.895,
+      "ci95_vs_heur": 1.3863,
+      "br_exploitability": 0.0,
+      "final_entropy": 0.2186,
+      "ckpt_path": "results\\ablations\\models\\zha_jin_hua_ExpA_Scale_h64_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\zha_jin_hua_ExpA_Scale_h64_e0.015.csv",
+      "wr_vs_default": 53.25,
+      "ev_vs_default": -11.017
+    },
+    {
+      "exp_tag": "ExpA_Scale",
+      "game": "zha_jin_hua",
+      "hidden": 192,
+      "ent_coef": 0.015,
+      "n_params": 46162,
+      "train_sec": 185.83,
+      "wr_vs_rand": 49.3,
+      "ev_vs_rand": 1.1195,
+      "wr_vs_heur": 43.5,
+      "ev_vs_heur": 2.1225,
+      "ci95_vs_heur": 0.6821,
+      "br_exploitability": 0.5207,
+      "final_entropy": 0.7492,
+      "ckpt_path": "results\\ablations\\models\\zha_jin_hua_ExpA_Scale_h192_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\zha_jin_hua_ExpA_Scale_h192_e0.015.csv",
+      "wr_vs_default": 50.0,
+      "ev_vs_default": 0.0
+    },
+    {
+      "exp_tag": "ExpA_Scale",
+      "game": "zha_jin_hua",
+      "hidden": 384,
+      "ent_coef": 0.015,
+      "n_params": 165970,
+      "train_sec": 193.15,
+      "wr_vs_rand": 50.55,
+      "ev_vs_rand": 1.071,
+      "wr_vs_heur": 55.25,
+      "ev_vs_heur": 2.8775,
+      "ci95_vs_heur": 0.6599,
+      "br_exploitability": 3.525,
+      "final_entropy": 0.7307,
+      "ckpt_path": "results\\ablations\\models\\zha_jin_hua_ExpA_Scale_h384_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\zha_jin_hua_ExpA_Scale_h384_e0.015.csv",
+      "wr_vs_default": 56.1,
+      "ev_vs_default": 0.2995
+    },
+    {
+      "exp_tag": "ExpB_Entropy",
+      "game": "zha_jin_hua",
+      "hidden": 192,
+      "ent_coef": 0.0,
+      "n_params": 46162,
+      "train_sec": 186.02,
+      "wr_vs_rand": 42.45,
+      "ev_vs_rand": 1.6965,
+      "wr_vs_heur": 35.5,
+      "ev_vs_heur": 2.0395,
+      "ci95_vs_heur": 0.7294,
+      "br_exploitability": 0.8014,
+      "final_entropy": 0.293,
+      "ckpt_path": "results\\ablations\\models\\zha_jin_hua_ExpB_Entropy_h192_e0.000.pt",
+      "log_csv": "results\\ablations\\logs\\zha_jin_hua_ExpB_Entropy_h192_e0.000.csv",
+      "wr_vs_default": 40.55,
+      "ev_vs_default": -0.3585
+    },
+    {
+      "exp_tag": "ExpB_Entropy",
+      "game": "zha_jin_hua",
+      "hidden": 192,
+      "ent_coef": 0.015,
+      "n_params": 46162,
+      "train_sec": 184.3,
+      "wr_vs_rand": 48.0,
+      "ev_vs_rand": 1.521,
+      "wr_vs_heur": 56.0,
+      "ev_vs_heur": 2.5465,
+      "ci95_vs_heur": 0.8304,
+      "br_exploitability": 0.0,
+      "final_entropy": 0.7837,
+      "ckpt_path": "results\\ablations\\models\\zha_jin_hua_ExpB_Entropy_h192_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\zha_jin_hua_ExpB_Entropy_h192_e0.015.csv",
+      "wr_vs_default": 50.0,
+      "ev_vs_default": 0.0
+    },
+    {
+      "exp_tag": "ExpB_Entropy",
+      "game": "zha_jin_hua",
+      "hidden": 192,
+      "ent_coef": 0.08,
+      "n_params": 46162,
+      "train_sec": 177.82,
+      "wr_vs_rand": 57.3,
+      "ev_vs_rand": 2.189,
+      "wr_vs_heur": 52.95,
+      "ev_vs_heur": 2.3305,
+      "ci95_vs_heur": 0.6614,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.0893,
+      "ckpt_path": "results\\ablations\\models\\zha_jin_hua_ExpB_Entropy_h192_e0.080.pt",
+      "log_csv": "results\\ablations\\logs\\zha_jin_hua_ExpB_Entropy_h192_e0.080.csv",
+      "wr_vs_default": 56.5,
+      "ev_vs_default": -0.078
+    },
+    {
+      "exp_tag": "ExpA_Scale",
+      "game": "liars_dice",
+      "hidden": 64,
+      "ent_coef": 0.015,
+      "n_params": 13880,
+      "train_sec": 191.06,
+      "wr_vs_rand": 97.65,
+      "ev_vs_rand": 0.953,
+      "wr_vs_heur": 43.05,
+      "ev_vs_heur": -0.139,
+      "ci95_vs_heur": 0.0429,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.2074,
+      "ckpt_path": "results\\ablations\\models\\liars_dice_ExpA_Scale_h64_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\liars_dice_ExpA_Scale_h64_e0.015.csv",
+      "wr_vs_default": 47.15,
+      "ev_vs_default": -0.057
+    },
+    {
+      "exp_tag": "ExpA_Scale",
+      "game": "liars_dice",
+      "hidden": 192,
+      "ent_coef": 0.015,
+      "n_params": 65848,
+      "train_sec": 183.02,
+      "wr_vs_rand": 97.75,
+      "ev_vs_rand": 0.955,
+      "wr_vs_heur": 48.05,
+      "ev_vs_heur": -0.039,
+      "ci95_vs_heur": 0.0431,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.0985,
+      "ckpt_path": "results\\ablations\\models\\liars_dice_ExpA_Scale_h192_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\liars_dice_ExpA_Scale_h192_e0.015.csv",
+      "wr_vs_default": 50.0,
+      "ev_vs_default": 0.0
+    },
+    {
+      "exp_tag": "ExpA_Scale",
+      "game": "liars_dice",
+      "hidden": 384,
+      "ent_coef": 0.015,
+      "n_params": 205240,
+      "train_sec": 182.87,
+      "wr_vs_rand": 98.65,
+      "ev_vs_rand": 0.973,
+      "wr_vs_heur": 62.35,
+      "ev_vs_heur": 0.247,
+      "ci95_vs_heur": 0.0427,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.2237,
+      "ckpt_path": "results\\ablations\\models\\liars_dice_ExpA_Scale_h384_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\liars_dice_ExpA_Scale_h384_e0.015.csv",
+      "wr_vs_default": 52.65,
+      "ev_vs_default": 0.053
+    },
+    {
+      "exp_tag": "ExpB_Entropy",
+      "game": "liars_dice",
+      "hidden": 192,
+      "ent_coef": 0.0,
+      "n_params": 65848,
+      "train_sec": 163.92,
+      "wr_vs_rand": 97.7,
+      "ev_vs_rand": 0.954,
+      "wr_vs_heur": 58.25,
+      "ev_vs_heur": 0.165,
+      "ci95_vs_heur": 0.0449,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.0128,
+      "ckpt_path": "results\\ablations\\models\\liars_dice_ExpB_Entropy_h192_e0.000.pt",
+      "log_csv": "results\\ablations\\logs\\liars_dice_ExpB_Entropy_h192_e0.000.csv",
+      "wr_vs_default": 50.65,
+      "ev_vs_default": 0.013
+    },
+    {
+      "exp_tag": "ExpB_Entropy",
+      "game": "liars_dice",
+      "hidden": 192,
+      "ent_coef": 0.015,
+      "n_params": 65848,
+      "train_sec": 165.49,
+      "wr_vs_rand": 98.55,
+      "ev_vs_rand": 0.971,
+      "wr_vs_heur": 61.8,
+      "ev_vs_heur": 0.236,
+      "ci95_vs_heur": 0.0403,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.1625,
+      "ckpt_path": "results\\ablations\\models\\liars_dice_ExpB_Entropy_h192_e0.015.pt",
+      "log_csv": "results\\ablations\\logs\\liars_dice_ExpB_Entropy_h192_e0.015.csv",
+      "wr_vs_default": 50.0,
+      "ev_vs_default": 0.0
+    },
+    {
+      "exp_tag": "ExpB_Entropy",
+      "game": "liars_dice",
+      "hidden": 192,
+      "ent_coef": 0.08,
+      "n_params": 65848,
+      "train_sec": 157.58,
+      "wr_vs_rand": 97.4,
+      "ev_vs_rand": 0.948,
+      "wr_vs_heur": 51.5,
+      "ev_vs_heur": 0.03,
+      "ci95_vs_heur": 0.0426,
+      "br_exploitability": 0.0,
+      "final_entropy": 1.5571,
+      "ckpt_path": "results\\ablations\\models\\liars_dice_ExpB_Entropy_h192_e0.080.pt",
+      "log_csv": "results\\ablations\\logs\\liars_dice_ExpB_Entropy_h192_e0.080.csv",
+      "wr_vs_default": 51.35,
+      "ev_vs_default": 0.027
+    }
+  ],
+  "total_elapsed_sec": 1867.47
+}

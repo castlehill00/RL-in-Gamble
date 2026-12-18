@@ -1,0 +1,8 @@
+game,policy,avg_steps,avg_legal_actions,entropy_bits,payoff_std,excess_kurtosis,cvar_5pct
+blackjack,Masked-PPO,102.95,4.11,1.56,0.9896,-1.816,-1.0
+in_between,RL(Masked-PPO),22.44,4.18,1.277,20.9629,77.02,-29.403
+banker_niuniu,RL(Masked-PPO),3.0,4.67,1.917,9.8602,16.877,-18.377
+hulhe,RL(PPO-NaiveSP),9.72,2.46,0.965,12.7544,-1.696,-17.557
+show_hand,RL(Masked-DQN),11.08,4.34,2.604,40.9494,-1.688,-50.0
+zha_jin_hua,RL(Masked-DQN),18.09,3.83,2.087,108.6567,-0.755,-201.466
+liars_dice,RL(Masked-PPO),5.13,84.65,4.494,0.9992,-1.994,-1.0

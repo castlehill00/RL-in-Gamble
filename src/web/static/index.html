@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GambleRL</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">GambleRL</div>
+    </div>
+
+    <div class="topbar-controls">
+      <button class="pill-btn" id="godModeBtn" title="开启后透视双方暗牌与对手骰盅">
+        <span class="dot"></span> 上帝视角
+      </button>
+
+      <button class="pill-btn active" id="coachBtn" title="人机实战中显示参考 AI 的实时动作建议与概率分布">
+        <span class="dot"></span> AI 建议
+      </button>
+
+      <div class="segmented" id="modeSwitch" role="group" aria-label="对局模式">
+        <button class="seg-btn active" data-mode="human_vs_ai">人机实战</button>
+        <button class="seg-btn" data-mode="ai_vs_ai">AI 观战复盘</button>
+      </div>
+
+      <button class="pill-btn theme-btn" id="themeBtn" title="切换暗色与浅色主题">
+        ☀ 浅色主题
+      </button>
+    </div>
+  </header>
+
+  <nav class="game-bar" id="gameTabs" aria-label="游戏切换"></nav>
+
+  <section class="session-toolbar">
+    <div class="toolbar-left">
+      <div class="select-group" id="p0SelectWrap">
+        <label id="p0SelectLabel">P0 模型</label>
+        <select id="p0Select"></select>
+      </div>
+      <div class="select-group" id="p1SelectWrap">
+        <label id="p1SelectLabel">对手 AI (P1)</label>
+        <select id="p1Select"></select>
+      </div>
+      <div class="select-group" id="coachSelectWrap">
+        <label>参考模型</label>
+        <select id="coachSelect"></select>
+      </div>
+      <div class="select-group seed-group">
+        <label>牌局种子</label>
+        <input id="seedInput" type="number" placeholder="随机" />
+      </div>
+    </div>
+
+    <div class="toolbar-right">
+      <button class="btn btn-accent hidden" id="stepAiBtn">单步推演 (Step)</button>
+      <button class="btn btn-warn hidden" id="autoPlayBtn">自动播放</button>
+      <button class="btn btn-primary" id="newGameBtn">新开一局</button>
+    </div>
+  </section>
+
+  <main class="arena-grid">
+    <!-- Left / Center: Interactive Game Table + Legal Action Dock -->
+    <section class="table-column">
+      <div class="table-shell" id="tableShell">
+        <div class="table-header">
+          <div class="table-title-wrap">
+            <span class="game-pill" id="tableGameTitle">加载中...</span>
+            <span class="phase-pill" id="tablePhaseTag"></span>
+          </div>
+          <div class="score-strip" id="scoreStrip"></div>
+        </div>
+
+        <div class="table-felt" id="tableFelt">
+          <!-- Dynamic game-specific visual table rendered by app.js -->
+        </div>
+
+        <div class="settlement-bar hidden" id="settlementBar"></div>
+      </div>
+
+      <div class="action-dock" id="actionDock">
+        <div class="dock-header">
+          <span class="dock-title" id="dockTitle">合法操作区</span>
+          <span class="dock-hint" id="dockHint"></span>
+        </div>
+        <div class="dock-body" id="dockBody"></div>
+      </div>
+    </section>
+
+    <!-- Right: AI Policy Probabilities + Telemetry + Step Log -->
+    <aside class="side-column">
+      <div class="panel probs-panel">
+        <div class="panel-head">
+          <h3 id="probsTitle">AI 策略概率透视</h3>
+          <span class="panel-sub" id="probsSub">实时合法动作概率分布</span>
+        </div>
+        <div class="probs-list" id="probsList">
+          <div class="empty-hint">等待对局开始...</div>
+        </div>
+      </div>
+
+      <div class="panel telemetry-panel">
+        <div class="panel-head">
+          <h3>牌局实时定量指标</h3>
+          <span class="panel-sub">环境状态特征与理论参考</span>
+        </div>
+        <div class="telemetry-grid" id="telemetryGrid"></div>
+      </div>
+
+      <div class="panel log-panel">
+        <div class="panel-head">
+          <h3>逐手决策时间线</h3>
+          <span class="panel-sub" id="stepCounter">Step 0</span>
+        </div>
+        <div class="history-list" id="historyList"></div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
