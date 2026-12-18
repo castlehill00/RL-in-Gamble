@@ -77,25 +77,29 @@ python -m scripts.run_arena --port 8080
 
 ## 五、 运行与复现命令
 
+> 仓库已内置全部 30 个最终模型权重（`results/models/`）与评测结果。若仅复查测试或体验交互牌桌，直接运行前 3 步即可，无需重跑训练。
+
 ```bash
-# 1. 安装依赖
+# 1. 安装依赖（Python 3.10+）
 pip install -r requirements.txt
 
 # 2. 运行测试
 python -m tests.test_all_envs
 python -m tests.test_web_arena
 
-# 3. 启动 Web 交互牌桌
+# 3. 启动 Web 交互牌桌 GambleRL
 python -m scripts.run_arena --port 8080
 
-# 4. 完整复现实验与图表
+# 4. 从零完整复现实验与图表（可选，耗时较长；请按依赖顺序执行）
 python -m scripts.collect_and_eda
 python -m scripts.train_all --device cpu --threads 4 --seed 2026
-python -m scripts.train_bj_betsizer --device cpu --threads 4
+python -m scripts.train_bj_betsizer
 python -m scripts.run_aligned_and_ablations
 python -m scripts.run_boost_experiments
+python -m scripts.evaluate_and_explain --device cpu --threads 4 --seed 80000
 python -m scripts.promote_and_reeval
 python -m scripts.run_long_aligned_curves
+python -m scripts.extract_replays_and_stats
+python -m scripts.capture_arena_screenshots   # 需本机安装 Edge 或 Chrome
 python -m scripts.generate_tight_figs
-python -m scripts.capture_arena_screenshots
 ```
