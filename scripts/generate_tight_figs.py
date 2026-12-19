@@ -314,8 +314,8 @@ def gen_fig3_rq1_elo_exploit() -> None:
     ax.set_xticks(x)
     ax.set_xticklabels([GAME_CN[g] for g in comp_games], rotation=26, ha="right")
     ax.set_ylim(0, 2.65)
-    ax.set_ylabel("对数可利用度 $\\ln(1+\\epsilon/s)$")
-    ax.set_title("(b) 最佳响应攻击可利用度 (越低越稳健)")
+    ax.set_ylabel("对数 BR-PPO 攻击收益 $\\ln(1+\\epsilon/s)$")
+    ax.set_title("(b) 有限预算 BR-PPO 攻击收益 (越低越难被针对)")
 
     handles, labels = axes[0].get_legend_handles_labels()
     fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.05), ncol=5, fontsize=7.1)
